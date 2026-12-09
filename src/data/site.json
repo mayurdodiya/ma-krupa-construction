@@ -78,6 +78,22 @@
     ],
     "wordmark": "/images/hero/wordmark.jpg"
   },
+  "featuredVideos": [
+    {
+      "id": "shyam-villa",
+      "label": "Villa Walkthrough",
+      "title": "Maa Krupa Shyam Villa",
+      "note": "A cinematic look at our colonial-style villa community and its clubhouse.",
+      "video": "/videos/featured/shyam-villa.mp4"
+    },
+    {
+      "id": "presentation",
+      "label": "Company Presentation",
+      "title": "Maa Krupa Group Presentation",
+      "note": "Who we are, what we build and how we deliver, in one short film.",
+      "video": "/videos/featured/presentation.mp4"
+    }
+  ],
   "reels": [
     {
       "id": "terrace",
