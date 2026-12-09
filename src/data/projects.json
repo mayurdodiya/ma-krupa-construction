@@ -518,7 +518,6 @@
   {
     "id": "krupa-residency",
     "name": "Maa Krupa Residency",
-    "name": "Maa Krupa Residency",
     "category": "residential",
     "status": "ongoing",
     "featured": true,
@@ -1021,6 +1020,845 @@
     "gallery": [
       "/images/projects/krupa-green-acres/1.jpg",
       "/images/projects/krupa-green-acres/2.jpg"
+    ]
+  },
+  {
+    "id": "krupa-glorious-villa",
+    "name": "Maa Krupa Glorious Villa",
+    "category": "residential",
+    "status": "ongoing",
+    "featured": false,
+    "tagline": "Open residential plots with gated entry at Piplod, Olpad",
+    "description": "Open residential plots on a planned layout at Piplod, Taluka Olpad, with a gated entrance, security cabin, RCC roads and a landscaped garden in common plot. Build your own villa on a clear-title plot with every utility already in place.",
+    "location": "Piplod, Olpad, Surat",
+    "address": "Block No. 081, Piplod, Taluka Olpad, Surat, Gujarat",
+    "reraNumber": "Registration details available on request",
+    "launchDate": "2024-06-01",
+    "possession": "Dec 2026",
+    "progress": 55,
+    "priceFrom": 1800000,
+    "priceLabel": "Plots from Rs. 18 Lac",
+    "areaRange": "1,200 - 2,400 sq.ft. plots",
+    "configurations": [
+      "Residential Plot",
+      "Corner Plot"
+    ],
+    "totalUnits": 62,
+    "landArea": "6.5 Acres",
+    "storeys": 2,
+    "expectedRentPerSqftMonth": 15,
+    "appreciationRate": 12,
+    "highlights": [
+      "Attractive entrance gate with security cabin",
+      "Compound walls and RCC internal roads",
+      "Well-planned drainage system and street lights",
+      "Landscaped garden in common plot (COP)"
+    ],
+    "amenities": [
+      "Entrance Gate",
+      "Security Cabin",
+      "RCC Roads",
+      "Drainage System",
+      "Street Lights",
+      "Landscaped Garden",
+      "Compound Wall"
+    ],
+    "specifications": [
+      {
+        "label": "Development",
+        "value": "NA / NOC approved plots with clear titles"
+      },
+      {
+        "label": "Roads",
+        "value": "RCC internal roads with well-planned drainage"
+      },
+      {
+        "label": "Street Lighting",
+        "value": "Street lights along all internal roads"
+      },
+      {
+        "label": "Entrance",
+        "value": "Attractive entrance gate with security cabin"
+      },
+      {
+        "label": "Boundary",
+        "value": "Compound walls around the layout"
+      },
+      {
+        "label": "Open Space",
+        "value": "Landscaped garden in COP"
+      }
+    ],
+    "nearby": [
+      {
+        "name": "Piplod Village",
+        "distance": "1.0 km"
+      },
+      {
+        "name": "Olpad Town",
+        "distance": "6 km"
+      },
+      {
+        "name": "Surat Railway Station",
+        "distance": "24 km"
+      },
+      {
+        "name": "Surat Airport",
+        "distance": "28 km"
+      }
+    ],
+    "cover": "/images/projects/krupa-glorious-villa/cover.jpg",
+    "gallery": [
+      "/images/projects/krupa-glorious-villa/1.jpg",
+      "/images/projects/krupa-glorious-villa/2.jpg",
+      "/images/projects/krupa-glorious-villa/3.jpg",
+      "/images/projects/krupa-glorious-villa/4.jpg",
+      "/images/projects/krupa-glorious-villa/5.jpg",
+      "/images/projects/krupa-glorious-villa/6.jpg"
+    ]
+  },
+  {
+    "id": "krupa-gokuldham-flats",
+    "name": "Maa Krupa Gokuldham Flats",
+    "category": "residential",
+    "status": "completed",
+    "featured": false,
+    "tagline": "Boutique 2 BHK flats in Vapi, G+4 low-rise",
+    "description": "Gokul Dham is a pair of low-rise apartment buildings in Vapi with efficient 2 BHK layouts of about 1,150 sq.ft., ample balconies and cross ventilation. Compact, well-connected and built for everyday family living.",
+    "location": "Vapi, Gujarat",
+    "address": "Gokul Dham, Vapi, Gujarat",
+    "reraNumber": "Registration details available on request",
+    "launchDate": "2019-08-01",
+    "possession": "Delivered 2021",
+    "progress": 100,
+    "priceFrom": 3200000,
+    "priceLabel": "Sold Out",
+    "areaRange": "1,150 sq.ft.",
+    "configurations": [
+      "2 BHK"
+    ],
+    "totalUnits": 40,
+    "landArea": "0.5 Acres",
+    "storeys": 5,
+    "expectedRentPerSqftMonth": 14,
+    "appreciationRate": 8,
+    "highlights": [
+      "Two buildings: Gokul Dham 1 and Gokul Dham 2",
+      "Typical floor plan of 1,150 sq.ft. 2 BHK",
+      "Large balconies attached to living and bedrooms",
+      "Designed with Vastu-friendly layouts"
+    ],
+    "amenities": [
+      "Covered Parking",
+      "Lift",
+      "24x7 Security",
+      "CCTV Surveillance",
+      "Power Backup",
+      "Rainwater Harvesting"
+    ],
+    "specifications": [
+      {
+        "label": "Structure",
+        "value": "RCC framed construction"
+      },
+      {
+        "label": "Flooring",
+        "value": "Vitrified tiles throughout"
+      },
+      {
+        "label": "Kitchen",
+        "value": "Granite platform with SS sink"
+      },
+      {
+        "label": "Bathrooms",
+        "value": "Branded CP and sanitary fittings"
+      },
+      {
+        "label": "Elevation",
+        "value": "Textured paint with stone cladding"
+      }
+    ],
+    "nearby": [
+      {
+        "name": "Vapi Railway Station",
+        "distance": "3.0 km"
+      },
+      {
+        "name": "GIDC Vapi",
+        "distance": "4.5 km"
+      },
+      {
+        "name": "Schools and Market",
+        "distance": "1.5 km"
+      },
+      {
+        "name": "NH-48",
+        "distance": "2.5 km"
+      }
+    ],
+    "cover": "/images/projects/krupa-gokuldham-flats/cover.jpg",
+    "gallery": [
+      "/images/projects/krupa-gokuldham-flats/1.jpg",
+      "/images/projects/krupa-gokuldham-flats/2.jpg",
+      "/images/projects/krupa-gokuldham-flats/3.jpg",
+      "/images/projects/krupa-gokuldham-flats/4.jpg",
+      "/images/projects/krupa-gokuldham-flats/5.jpg",
+      "/images/projects/krupa-gokuldham-flats/6.jpg",
+      "/images/projects/krupa-gokuldham-flats/7.jpg",
+      "/images/projects/krupa-gokuldham-flats/8.jpg",
+      "/images/projects/krupa-gokuldham-flats/9.jpg",
+      "/images/projects/krupa-gokuldham-flats/10.jpg"
+    ]
+  },
+  {
+    "id": "krupa-green-villa",
+    "name": "Maa Krupa Green Villa",
+    "category": "residential",
+    "status": "ongoing",
+    "featured": false,
+    "tagline": "Bungalow plots in a green gated layout at Navsari",
+    "description": "A gated bungalow plot scheme at Navsari with wide internal roads, landscaped gardens and a signature entry gate. Buy a plot and build the contemporary villa shown in our reference designs, with a private lawn and optional pool.",
+    "location": "Navsari, Gujarat",
+    "address": "Maa Krupa Green Villa, Navsari, Gujarat",
+    "reraNumber": "Registration details available on request",
+    "launchDate": "2024-03-01",
+    "possession": "Mar 2027",
+    "progress": 50,
+    "priceFrom": 2200000,
+    "priceLabel": "Plots from Rs. 22 Lac",
+    "areaRange": "1,500 - 3,000 sq.ft. plots",
+    "configurations": [
+      "Bungalow Plot",
+      "Corner Plot"
+    ],
+    "totalUnits": 48,
+    "landArea": "7 Acres",
+    "storeys": 2,
+    "expectedRentPerSqftMonth": 16,
+    "appreciationRate": 11,
+    "highlights": [
+      "Bungalow plots with reference villa designs",
+      "Gated entry with designed gate and security",
+      "Wide internal roads and landscaped gardens",
+      "Close to Navsari city and highway"
+    ],
+    "amenities": [
+      "Entrance Gate",
+      "Landscaped Gardens",
+      "Wide RCC Roads",
+      "Street Lights",
+      "Security Cabin",
+      "Drainage System"
+    ],
+    "specifications": [
+      {
+        "label": "Development",
+        "value": "NA / NOC approved plots with clear titles"
+      },
+      {
+        "label": "Roads",
+        "value": "RCC internal roads with well-planned drainage"
+      },
+      {
+        "label": "Street Lighting",
+        "value": "Street lights along all internal roads"
+      },
+      {
+        "label": "Entrance",
+        "value": "Attractive entrance gate with security cabin"
+      },
+      {
+        "label": "Boundary",
+        "value": "Compound walls around the layout"
+      },
+      {
+        "label": "Open Space",
+        "value": "Landscaped gardens and green belts"
+      }
+    ],
+    "nearby": [
+      {
+        "name": "Navsari City Centre",
+        "distance": "8 km"
+      },
+      {
+        "name": "Navsari Railway Station",
+        "distance": "9 km"
+      },
+      {
+        "name": "Highway Access",
+        "distance": "3 km"
+      },
+      {
+        "name": "Surat",
+        "distance": "35 km"
+      }
+    ],
+    "cover": "/images/projects/krupa-green-villa/cover.jpg",
+    "gallery": [
+      "/images/projects/krupa-green-villa/1.jpg",
+      "/images/projects/krupa-green-villa/2.jpg",
+      "/images/projects/krupa-green-villa/3.jpg",
+      "/images/projects/krupa-green-villa/4.jpg",
+      "/images/projects/krupa-green-villa/5.jpg",
+      "/images/projects/krupa-green-villa/6.jpg",
+      "/images/projects/krupa-green-villa/7.jpg",
+      "/images/projects/krupa-green-villa/8.jpg"
+    ]
+  },
+  {
+    "id": "krupa-lake-city",
+    "name": "Maa Krupa Lake City",
+    "category": "residential",
+    "status": "ongoing",
+    "featured": false,
+    "tagline": "Lake-themed plotted township with a central water body",
+    "description": "Lake City is a plotted residential layout organised around a landscaped lake and gardens, with a grand entrance, wide roads and generous open spaces. Plots of varied sizes suit both compact homes and larger bungalows.",
+    "location": "Olpad, Surat",
+    "address": "Block No. 340P1, Olpad, Surat, Gujarat",
+    "reraNumber": "Registration details available on request",
+    "launchDate": "2024-01-01",
+    "possession": "Dec 2026",
+    "progress": 60,
+    "priceFrom": 1500000,
+    "priceLabel": "Plots from Rs. 15 Lac",
+    "areaRange": "900 - 2,200 sq.ft. plots",
+    "configurations": [
+      "Residential Plot",
+      "Corner Plot"
+    ],
+    "totalUnits": 140,
+    "landArea": "12 Acres",
+    "storeys": 2,
+    "expectedRentPerSqftMonth": 14,
+    "appreciationRate": 12,
+    "highlights": [
+      "Central lake and landscaped garden",
+      "Grand branded entrance gate",
+      "Wide internal roads with greenery",
+      "Choice of 140 plots in varied sizes"
+    ],
+    "amenities": [
+      "Lake and Waterfront",
+      "Landscaped Gardens",
+      "Children's Park",
+      "Yoga Zone",
+      "Entrance Gate",
+      "Street Lights",
+      "Drainage System"
+    ],
+    "specifications": [
+      {
+        "label": "Development",
+        "value": "NA approved plots with clear titles"
+      },
+      {
+        "label": "Roads",
+        "value": "Wide internal roads"
+      },
+      {
+        "label": "Water Body",
+        "value": "Central lake with landscaped edge"
+      },
+      {
+        "label": "Entrance",
+        "value": "Designed gate with security cabin"
+      },
+      {
+        "label": "Street Lighting",
+        "value": "Street lights on all roads"
+      }
+    ],
+    "nearby": [
+      {
+        "name": "Olpad Town",
+        "distance": "4 km"
+      },
+      {
+        "name": "Surat Railway Station",
+        "distance": "26 km"
+      },
+      {
+        "name": "Surat Airport",
+        "distance": "30 km"
+      },
+      {
+        "name": "Kim-Mandvi Road",
+        "distance": "3 km"
+      }
+    ],
+    "cover": "/images/projects/krupa-lake-city/cover.jpg",
+    "gallery": [
+      "/images/projects/krupa-lake-city/1.jpg",
+      "/images/projects/krupa-lake-city/2.jpg",
+      "/images/projects/krupa-lake-city/3.jpg"
+    ]
+  },
+  {
+    "id": "krupa-luxurious",
+    "name": "Maa Krupa Luxurious Homes",
+    "category": "residential",
+    "status": "upcoming",
+    "featured": false,
+    "tagline": "Row-house bungalows with terrace decks near Piplod",
+    "description": "Premium row-house bungalows with earthy stone and wood elevations, private terraces and gated access, set on a tidy 64-plot layout near Piplod in Olpad. Wide 25 ft and 30 ft roads give every home easy access.",
+    "location": "Piplod, Olpad, Surat",
+    "address": "Block No. 365/1, Piplod, Taluka Olpad, Surat, Gujarat",
+    "reraNumber": "Registration details available on request",
+    "launchDate": "2026-12-01",
+    "possession": "Dec 2028",
+    "progress": 10,
+    "priceFrom": 4500000,
+    "priceLabel": "Pre-launch Rs. 45 Lac",
+    "areaRange": "1,000 - 1,600 sq.ft.",
+    "configurations": [
+      "3 BHK Row House",
+      "4 BHK Row House"
+    ],
+    "totalUnits": 64,
+    "landArea": "5 Acres",
+    "storeys": 2,
+    "expectedRentPerSqftMonth": 18,
+    "appreciationRate": 12,
+    "highlights": [
+      "64 row-house plots on 25 and 30 ft wide roads",
+      "Contemporary stone and wood elevations",
+      "Private terrace and parking for each home",
+      "Dedicated garden at the entry"
+    ],
+    "amenities": [
+      "Gated Entry",
+      "Landscaped Garden",
+      "Wide Roads",
+      "Street Lights",
+      "24x7 Security",
+      "Drainage System"
+    ],
+    "specifications": [
+      {
+        "label": "Structure",
+        "value": "RCC framed, seismic compliant"
+      },
+      {
+        "label": "Elevation",
+        "value": "Stone cladding with textured finish"
+      },
+      {
+        "label": "Flooring",
+        "value": "Vitrified tiles"
+      },
+      {
+        "label": "Kitchen",
+        "value": "Granite platform with SS sink"
+      },
+      {
+        "label": "Roads",
+        "value": "25 ft and 30 ft wide internal roads"
+      }
+    ],
+    "nearby": [
+      {
+        "name": "Piplod Village",
+        "distance": "1.2 km"
+      },
+      {
+        "name": "Olpad Town",
+        "distance": "6 km"
+      },
+      {
+        "name": "Surat Railway Station",
+        "distance": "24 km"
+      },
+      {
+        "name": "Surat Airport",
+        "distance": "28 km"
+      }
+    ],
+    "cover": "/images/projects/krupa-luxurious/cover.jpg",
+    "gallery": [
+      "/images/projects/krupa-luxurious/1.jpg",
+      "/images/projects/krupa-luxurious/2.jpg",
+      "/images/projects/krupa-luxurious/3.jpg",
+      "/images/projects/krupa-luxurious/4.jpg"
+    ]
+  },
+  {
+    "id": "krupa-raj-palace",
+    "name": "Maa Krupa Raj Palace",
+    "category": "residential",
+    "status": "ongoing",
+    "featured": false,
+    "tagline": "Premium villa plots with a statement entrance",
+    "description": "Raj Palace is a boutique layout of 32 villa plots with a statement gate, tree-lined roads and a landscaped garden. Contemporary villas with generous frontage and private lawns define the streetscape.",
+    "location": "Piplod, Olpad, Surat",
+    "address": "Block No. 1017, Piplod, Taluka Olpad, Surat, Gujarat",
+    "reraNumber": "Registration details available on request",
+    "launchDate": "2024-09-01",
+    "possession": "Jun 2027",
+    "progress": 40,
+    "priceFrom": 2800000,
+    "priceLabel": "Plots from Rs. 28 Lac",
+    "areaRange": "1,100 - 1,900 sq.ft. plots",
+    "configurations": [
+      "Villa Plot",
+      "Corner Plot"
+    ],
+    "totalUnits": 32,
+    "landArea": "3 Acres",
+    "storeys": 2,
+    "expectedRentPerSqftMonth": 17,
+    "appreciationRate": 11,
+    "highlights": [
+      "Only 32 plots in an exclusive gated layout",
+      "Statement entrance gate with security",
+      "Landscaped garden and green belt",
+      "25 ft and 30 ft wide roads"
+    ],
+    "amenities": [
+      "Entrance Gate",
+      "Landscaped Garden",
+      "Wide Roads",
+      "Street Lights",
+      "Security Cabin",
+      "Drainage System"
+    ],
+    "specifications": [
+      {
+        "label": "Development",
+        "value": "NA / NOC approved plots with clear titles"
+      },
+      {
+        "label": "Roads",
+        "value": "RCC internal roads with well-planned drainage"
+      },
+      {
+        "label": "Street Lighting",
+        "value": "Street lights along all internal roads"
+      },
+      {
+        "label": "Entrance",
+        "value": "Attractive entrance gate with security cabin"
+      },
+      {
+        "label": "Boundary",
+        "value": "Compound walls around the layout"
+      },
+      {
+        "label": "Open Space",
+        "value": "Landscaped garden in COP"
+      }
+    ],
+    "nearby": [
+      {
+        "name": "Piplod Village",
+        "distance": "1.0 km"
+      },
+      {
+        "name": "Olpad Town",
+        "distance": "6 km"
+      },
+      {
+        "name": "Surat Railway Station",
+        "distance": "24 km"
+      },
+      {
+        "name": "Surat Airport",
+        "distance": "28 km"
+      }
+    ],
+    "cover": "/images/projects/krupa-raj-palace/cover.jpg",
+    "gallery": [
+      "/images/projects/krupa-raj-palace/1.jpg",
+      "/images/projects/krupa-raj-palace/2.jpg",
+      "/images/projects/krupa-raj-palace/3.jpg"
+    ]
+  },
+  {
+    "id": "krupa-residency-villas",
+    "name": "Maa Krupa Residency Villas",
+    "category": "residential",
+    "status": "completed",
+    "featured": false,
+    "tagline": "Delivered plotted community with ready bungalows",
+    "description": "A fully developed plotted residential community of around 150 plots around a central circular garden, with green belts and wide roads. Several owners have already built contemporary bungalows and moved in.",
+    "location": "Surat, Gujarat",
+    "address": "Maa Krupa Residency, Surat, Gujarat",
+    "reraNumber": "Registration details available on request",
+    "launchDate": "2019-01-01",
+    "possession": "Delivered 2022",
+    "progress": 100,
+    "priceFrom": 2000000,
+    "priceLabel": "Sold Out",
+    "areaRange": "900 - 1,800 sq.ft. plots",
+    "configurations": [
+      "Residential Plot",
+      "Bungalow"
+    ],
+    "totalUnits": 150,
+    "landArea": "9 Acres",
+    "storeys": 2,
+    "expectedRentPerSqftMonth": 15,
+    "appreciationRate": 10,
+    "highlights": [
+      "Central circular garden and green belts",
+      "Around 150 plots with wide roads",
+      "Fully developed with all utilities",
+      "Bungalows already built and occupied"
+    ],
+    "amenities": [
+      "Central Garden",
+      "Green Belts",
+      "Wide RCC Roads",
+      "Street Lights",
+      "Drainage System",
+      "Security Cabin"
+    ],
+    "specifications": [
+      {
+        "label": "Development",
+        "value": "NA / NOC approved plots with clear titles"
+      },
+      {
+        "label": "Roads",
+        "value": "RCC internal roads with well-planned drainage"
+      },
+      {
+        "label": "Street Lighting",
+        "value": "Street lights along all internal roads"
+      },
+      {
+        "label": "Entrance",
+        "value": "Attractive entrance gate with security cabin"
+      },
+      {
+        "label": "Boundary",
+        "value": "Compound walls around the layout"
+      },
+      {
+        "label": "Open Space",
+        "value": "Central garden and green belts"
+      }
+    ],
+    "nearby": [
+      {
+        "name": "Main Road",
+        "distance": "1 km"
+      },
+      {
+        "name": "Surat Railway Station",
+        "distance": "20 km"
+      },
+      {
+        "name": "Surat Airport",
+        "distance": "25 km"
+      }
+    ],
+    "cover": "/images/projects/krupa-residency-villas/cover.jpg",
+    "gallery": [
+      "/images/projects/krupa-residency-villas/1.jpg"
+    ]
+  },
+  {
+    "id": "krupa-vrundavan-villa",
+    "name": "Maa Krupa Vrundavan Villa",
+    "category": "residential",
+    "status": "ongoing",
+    "featured": false,
+    "tagline": "Bungalow plots with private lawns at Navsari",
+    "description": "Vrundavan Villa offers spacious bungalow plots at Navsari, with a designed entry gate, a tennis court, a children's play area and green pockets. Reference villas show a private garden, gazebo and optional pool.",
+    "location": "Navsari, Gujarat",
+    "address": "Block No. 1992, Vrundavan Farms, Taluka Navsari, Gujarat",
+    "reraNumber": "Registration details available on request",
+    "launchDate": "2024-05-01",
+    "possession": "Jun 2027",
+    "progress": 45,
+    "priceFrom": 2400000,
+    "priceLabel": "Plots from Rs. 24 Lac",
+    "areaRange": "1,800 - 3,500 sq.ft. plots",
+    "configurations": [
+      "Bungalow Plot",
+      "Corner Plot"
+    ],
+    "totalUnits": 110,
+    "landArea": "10 Acres",
+    "storeys": 2,
+    "expectedRentPerSqftMonth": 16,
+    "appreciationRate": 11,
+    "highlights": [
+      "Spacious bungalow plots with private lawns",
+      "Designed entry gate with security",
+      "Tennis court and children's play area",
+      "Multiple garden pockets across the layout"
+    ],
+    "amenities": [
+      "Entrance Gate",
+      "Tennis Court",
+      "Children's Play Area",
+      "Landscaped Gardens",
+      "Wide Roads",
+      "Street Lights",
+      "Security Cabin"
+    ],
+    "specifications": [
+      {
+        "label": "Development",
+        "value": "NA / NOC approved plots with clear titles"
+      },
+      {
+        "label": "Roads",
+        "value": "RCC internal roads with well-planned drainage"
+      },
+      {
+        "label": "Street Lighting",
+        "value": "Street lights along all internal roads"
+      },
+      {
+        "label": "Entrance",
+        "value": "Attractive entrance gate with security cabin"
+      },
+      {
+        "label": "Boundary",
+        "value": "Compound walls around the layout"
+      },
+      {
+        "label": "Open Space",
+        "value": "Gardens and play zones"
+      }
+    ],
+    "nearby": [
+      {
+        "name": "Navsari City Centre",
+        "distance": "8 km"
+      },
+      {
+        "name": "Navsari Railway Station",
+        "distance": "9 km"
+      },
+      {
+        "name": "Highway Access",
+        "distance": "3 km"
+      },
+      {
+        "name": "Surat",
+        "distance": "35 km"
+      }
+    ],
+    "cover": "/images/projects/krupa-vrundavan-villa/cover.jpg",
+    "gallery": [
+      "/images/projects/krupa-vrundavan-villa/1.jpg",
+      "/images/projects/krupa-vrundavan-villa/2.jpg",
+      "/images/projects/krupa-vrundavan-villa/3.jpg",
+      "/images/projects/krupa-vrundavan-villa/4.jpg",
+      "/images/projects/krupa-vrundavan-villa/5.jpg",
+      "/images/projects/krupa-vrundavan-villa/6.jpg",
+      "/images/projects/krupa-vrundavan-villa/7.jpg",
+      "/images/projects/krupa-vrundavan-villa/8.jpg"
+    ]
+  },
+  {
+    "id": "krupa-shyam-palace",
+    "name": "Maa Krupa Shyam Palace",
+    "category": "residential",
+    "status": "ongoing",
+    "featured": false,
+    "tagline": "Colonial-style villas with a clubhouse, pool and gym",
+    "description": "Shyam Palace is a gated villa community in classical white colonnade architecture, with arched balconies, landscaped lawns and a grand entrance. A resort-style clubhouse with swimming pool, gymnasium, indoor games and entertainment zones sits at the heart of the layout.",
+    "location": "Surat, Gujarat",
+    "address": "Maa Krupa Shyam Palace, Surat, Gujarat",
+    "reraNumber": "Registration details available on request",
+    "launchDate": "2025-01-01",
+    "possession": "Dec 2027",
+    "progress": 35,
+    "priceFrom": 6500000,
+    "priceLabel": "Starting Rs. 65 Lac",
+    "areaRange": "1,400 - 2,600 sq.ft.",
+    "configurations": [
+      "3 BHK Villa",
+      "4 BHK Villa"
+    ],
+    "totalUnits": 96,
+    "landArea": "6 Acres",
+    "storeys": 2,
+    "expectedRentPerSqftMonth": 22,
+    "appreciationRate": 11,
+    "highlights": [
+      "Classical white colonnade villa architecture",
+      "Resort-style clubhouse with swimming pool and gym",
+      "Indoor games room and entertainment zone",
+      "Grand gated entrance with landscaped lawns"
+    ],
+    "amenities": [
+      "Clubhouse",
+      "Swimming Pool",
+      "Gymnasium",
+      "Indoor Games",
+      "Entertainment Zone",
+      "Landscaped Lawns",
+      "Gated Entrance",
+      "24x7 Security",
+      "Covered Parking"
+    ],
+    "specifications": [
+      {
+        "label": "Structure",
+        "value": "RCC framed, seismic zone III compliant"
+      },
+      {
+        "label": "Elevation",
+        "value": "Classical white facade with arched balconies"
+      },
+      {
+        "label": "Flooring",
+        "value": "Premium vitrified tiles, wooden-finish in bedrooms"
+      },
+      {
+        "label": "Kitchen",
+        "value": "Granite platform with SS sink"
+      },
+      {
+        "label": "Bathrooms",
+        "value": "Branded CP and sanitary fittings"
+      },
+      {
+        "label": "Lobby",
+        "value": "Marble-finish reception with designer seating"
+      }
+    ],
+    "nearby": [
+      {
+        "name": "Main Road",
+        "distance": "1 km"
+      },
+      {
+        "name": "Surat Railway Station",
+        "distance": "12 km"
+      },
+      {
+        "name": "Surat Airport",
+        "distance": "15 km"
+      }
+    ],
+    "cover": "/images/projects/krupa-shyam-palace/cover.jpg",
+    "gallery": [
+      "/images/projects/krupa-shyam-palace/1.jpg",
+      "/images/projects/krupa-shyam-palace/2.jpg",
+      "/images/projects/krupa-shyam-palace/3.jpg",
+      "/images/projects/krupa-shyam-palace/4.jpg",
+      "/images/projects/krupa-shyam-palace/5.jpg",
+      "/images/projects/krupa-shyam-palace/6.jpg",
+      "/images/projects/krupa-shyam-palace/7.jpg",
+      "/images/projects/krupa-shyam-palace/8.jpg",
+      "/images/projects/krupa-shyam-palace/9.jpg",
+      "/images/projects/krupa-shyam-palace/10.jpg",
+      "/images/projects/krupa-shyam-palace/11.jpg",
+      "/images/projects/krupa-shyam-palace/12.jpg",
+      "/images/projects/krupa-shyam-palace/13.jpg",
+      "/images/projects/krupa-shyam-palace/14.jpg",
+      "/images/projects/krupa-shyam-palace/15.jpg",
+      "/images/projects/krupa-shyam-palace/16.jpg",
+      "/images/projects/krupa-shyam-palace/17.jpg",
+      "/images/projects/krupa-shyam-palace/18.jpg",
+      "/images/projects/krupa-shyam-palace/19.jpg"
     ]
   }
 ]

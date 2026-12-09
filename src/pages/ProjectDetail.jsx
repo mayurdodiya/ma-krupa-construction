@@ -4,7 +4,7 @@ import { motion } from 'framer-motion';
 import {
   MapPin, CalendarClock, Maximize2, Building, Layers, ShieldCheck, Check,
   Phone, MessageCircle, CalendarCheck, Calculator, ArrowRight, Images, Navigation,
-  Play,
+  Play, ArrowLeft,
 } from 'lucide-react';
 import {
   getProject, getCategory, relatedProjects, site, telLink, waLink,
@@ -85,6 +85,12 @@ export default function ProjectDetail() {
 
         <div className="container-x relative py-12 sm:py-16 lg:py-20">
           <Reveal y={12}>
+            <Link
+              to={`/projects?category=${project.category}`}
+              className="mb-4 inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-4 py-1.5 text-sm font-medium text-white backdrop-blur transition hover:bg-white/20"
+            >
+              <ArrowLeft size={16} aria-hidden="true" /> Back to {category?.name}
+            </Link>
             <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-2 text-xs text-white/45">
               <Link to="/" className="hover:text-brand-300">Home</Link>
               <span>/</span>

@@ -4,6 +4,7 @@ import { WordmarkReveal } from '@/components/home/WordmarkReveal';
 import { CategoryShowcase } from '@/components/home/CategoryShowcase';
 import { MarqueeStrip } from '@/components/home/MarqueeStrip';
 import { ProjectShowcase } from '@/components/home/ProjectShowcase';
+import { FeaturedVideos } from '@/components/home/FeaturedVideos';
 import { Tower3D } from '@/components/home/Tower3D';
 import { LegacyBanner } from '@/components/home/LegacyBanner';
 import { WhyUs } from '@/components/home/WhyUs';
@@ -37,6 +38,7 @@ export default function Home() {
       <Hero />
       <VideoShowcase />
       <Tower3D />
+      <FeaturedVideos />
       <WordmarkReveal />
       <CategoryShowcase />
       <MarqueeStrip />
