@@ -9,16 +9,8 @@
   }
 
   * { -webkit-tap-highlight-color: transparent; }
+  input::placeholder, textarea::placeholder { color: #2878B9; opacity: 0.7; }
   html { scroll-behavior: smooth; }
-
-  /* On desktop/laptop viewports the layout is tuned to read well at an
-     80% browser zoom — more of each section fits the screen without
-     content spilling past the fold. Scoped to lg+ only: phones and
-     tablets already size everything for their own viewport and don't
-     need (or want) a further zoom-out. */
-  @media (min-width: 1024px) {
-    html { zoom: 0.8; }
-  }
 
   /* Single light coastal-blue theme. Dark "curtain" panels (footer, CTA
      bands, photo overlays) are opt-in per section (.panel-dark) rather than
@@ -51,7 +43,7 @@
            disabled:pointer-events-none disabled:opacity-60;
   }
   .btn-primary { @apply btn bg-brand-500 text-white shadow-lift hover:bg-brand-600 hover:-translate-y-0.5 active:translate-y-0; }
-  .btn-dark    { @apply btn bg-ink-900 text-white ring-1 ring-white/10 hover:bg-ink-800 hover:-translate-y-0.5; }
+  .btn-dark    { @apply btn bg-ink-900 text-white ring-1 ring-white/10 hover:bg-white/10 hover:-translate-y-0.5; }
   /* Default outline button — for the light page body: dark border/text. */
   .btn-outline { @apply btn border border-ink-300 bg-transparent text-ink-900 hover:border-brand-500 hover:bg-brand-500/10 hover:text-brand-700; }
   /* Same shape, for use OVER a photo or a .panel-dark section (Hero carousel,
@@ -73,7 +65,7 @@
   .card { @apply rounded-2xl border border-ink-200 bg-white/80 shadow-soft backdrop-blur-sm; }
   .card-lux {
     @apply relative overflow-hidden rounded-[1.25rem] border border-ink-200 bg-white/90
-           shadow-soft transition-all duration-500 hover:border-brand-400/50 hover:shadow-glow;
+           shadow-soft transition-all duration-500 hover:border-brand-500/50 hover:shadow-glow;
   }
   .chip { @apply inline-flex items-center gap-1.5 rounded-md px-3 py-1 text-[11px] font-semibold uppercase tracking-wider; }
 
@@ -89,11 +81,8 @@
   .panel-light .muted { @apply text-ink-600; }
   .panel-light .h-section { @apply text-ink-900; }
 
-  /* Rounded top curtain used between sections (matches the reference site).
-     The negative top margin must grow in lockstep with the radius at each
-     breakpoint — otherwise the corner arc outgrows the overlap and the page
-     background peeks through underneath it instead of the section above. */
-  .curtain-top { @apply rounded-t-[2rem] -mt-8 sm:rounded-t-[3rem] sm:-mt-12 lg:rounded-t-[4rem] lg:-mt-16; }
+  /* Rounded top curtain used between sections (matches the reference site). */
+  .curtain-top { @apply rounded-t-[2rem] sm:rounded-t-[3rem] lg:rounded-t-[4rem]; }
   .curtain-btm { @apply rounded-b-[2rem] sm:rounded-b-[3rem] lg:rounded-b-[4rem]; }
 
   /* ---- Type ---------------------------------------------------------- */

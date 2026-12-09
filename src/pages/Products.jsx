@@ -14,7 +14,7 @@ const ICONS = { HardHat, Factory, Building, Sofa, Map, ClipboardList, Wrench, Tr
 export default function Products() {
   usePageMeta(
     `Services and Products — ${site.name}`,
-    'Turnkey construction, PEB industrial sheds, RCC structure works, interior fit-out, land development and project management by Maa Krupa Construction.',
+    'Turnkey construction, PEB industrial sheds, RCC structure works, interior fit-out, land development and project management by Maa Krupa Group.',
   );
 
   return (
@@ -34,7 +34,7 @@ export default function Products() {
               const Icon = ICONS[p.icon] ?? HardHat;
               return (
                 <RevealItem key={p.id} className="h-full">
-                  <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-ink-100 bg-white shadow-soft transition-all duration-400 hover:-translate-y-1.5 hover:border-brand-300 hover:shadow-glow dark:border-ink-800 dark:bg-ink-900 dark:hover:border-brand-700">
+                  <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-ink-100 bg-white shadow-soft transition-all duration-400 hover:-translate-y-1.5 hover:border-brand-500 hover:shadow-glow dark:border-ink-800 dark:bg-ink-900 dark:hover:border-brand-700">
                     <div className="relative aspect-[16/9] overflow-hidden">
                       <img
                         src={p.image}

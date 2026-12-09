@@ -5,9 +5,10 @@ import { Reveal } from '@/components/common/Reveal';
 
 export function CtaBanner() {
   return (
+    <div className="relative">
     <section className="relative overflow-hidden bg-brand-700 py-16 sm:py-20">
       <div aria-hidden="true" className="absolute inset-0 bg-grid-lines bg-[size:48px_48px] opacity-20" />
-      <div aria-hidden="true" className="pointer-events-none absolute -start-24 -top-24 h-72 w-72 rounded-full bg-brand-400/25 blur-3xl" />
+      <div aria-hidden="true" className="pointer-events-none absolute -start-24 -top-24 h-72 w-72 rounded-full bg-brand-500/25 blur-3xl" />
       <div aria-hidden="true" className="pointer-events-none absolute -bottom-28 end-0 h-80 w-80 rounded-full bg-ink-950/25 blur-3xl" />
 
       <div className="container-x relative text-center">
@@ -46,5 +47,9 @@ export function CtaBanner() {
         </Reveal>
       </div>
     </section>
+    {/* Sits behind the footer's rounded top corners so the curve blends into this
+        band instead of exposing the white page background. */}
+    <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-full h-16 bg-brand-700" />
+    </div>
   );
 }

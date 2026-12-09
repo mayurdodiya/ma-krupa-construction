@@ -6,13 +6,13 @@ import { statuses } from '@/lib/site';
 const TONE = {
   ongoing: 'bg-brand-500/15 text-brand-200 ring-brand-400/35',
   upcoming: 'bg-sky-400/15 text-sky-200 ring-sky-300/35',
-  completed: 'bg-emerald-400/15 text-emerald-200 ring-emerald-300/35',
+  completed: 'bg-brand-300/15 text-brand-200 ring-brand-300/35',
 };
 
 const DOT = {
-  ongoing: 'bg-brand-400',
+  ongoing: 'bg-brand-500',
   upcoming: 'bg-sky-300',
-  completed: 'bg-emerald-300',
+  completed: 'bg-brand-300',
 };
 
 export function StatusBadge({ status, className = '', showDot = true }) {

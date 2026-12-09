@@ -6,7 +6,6 @@ import { MarqueeStrip } from '@/components/home/MarqueeStrip';
 import { ProjectShowcase } from '@/components/home/ProjectShowcase';
 import { Tower3D } from '@/components/home/Tower3D';
 import { LegacyBanner } from '@/components/home/LegacyBanner';
-import { BusinessShowcase } from '@/components/home/BusinessShowcase';
 import { WhyUs } from '@/components/home/WhyUs';
 import { CalculatorTeaser } from '@/components/home/CalculatorTeaser';
 import { ReraStrip } from '@/components/home/ReraStrip';
@@ -43,10 +42,9 @@ export default function Home() {
       <MarqueeStrip />
       <ProjectShowcase />
       <LegacyBanner />
-      <BusinessShowcase />
       <WhyUs />
       <CalculatorTeaser />
-      <ReraStrip />
+      {/* RERA strip hidden for now: <ReraStrip /> */}
       <Testimonials />
       <CtaBanner />
     </>

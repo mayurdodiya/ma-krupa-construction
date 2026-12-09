@@ -29,7 +29,7 @@ export function CalculatorTeaser() {
           <TiltIn className="h-full">
             <Link
               to="/calculators?tab=emi"
-              className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-ink-100 bg-gradient-to-br from-white to-ink-50 p-7 shadow-soft transition-all duration-400 hover:-translate-y-1.5 hover:border-brand-300 hover:shadow-glow dark:border-ink-800 dark:from-ink-900 dark:to-ink-950"
+              className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-ink-100 bg-gradient-to-br from-white to-ink-50 p-7 shadow-soft transition-all duration-400 hover:-translate-y-1.5 hover:border-brand-500 hover:shadow-glow dark:border-ink-800 dark:from-ink-900 dark:to-ink-950"
             >
               <span aria-hidden="true" className="absolute -end-10 -top-10 h-40 w-40 rounded-full bg-brand-500/[0.07] transition-transform duration-700 group-hover:scale-150" />
 
@@ -70,9 +70,9 @@ export function CalculatorTeaser() {
           <TiltIn className="h-full" delay={0.1}>
             <Link
               to="/calculators?tab=roi"
-              className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-ink-100 bg-gradient-to-br from-white to-ink-50 p-7 shadow-soft transition-all duration-400 hover:-translate-y-1.5 hover:border-brand-300 hover:shadow-glow dark:border-ink-800 dark:from-ink-900 dark:to-ink-950"
+              className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-ink-100 bg-gradient-to-br from-white to-ink-50 p-7 shadow-soft transition-all duration-400 hover:-translate-y-1.5 hover:border-brand-500 hover:shadow-glow dark:border-ink-800 dark:from-ink-900 dark:to-ink-950"
             >
-              <span aria-hidden="true" className="absolute -end-10 -top-10 h-40 w-40 rounded-full bg-emerald-500/[0.07] transition-transform duration-700 group-hover:scale-150" />
+              <span aria-hidden="true" className="absolute -end-10 -top-10 h-40 w-40 rounded-full bg-brand-500/[0.07] transition-transform duration-700 group-hover:scale-150" />
 
               <span className="relative grid h-12 w-12 place-items-center rounded-xl bg-brand-500/15 text-brand-300 ring-1 ring-brand-500/30">
                 <TrendingUp className="h-5 w-5" />
@@ -90,7 +90,7 @@ export function CalculatorTeaser() {
                 <p className="text-[11px] font-bold uppercase tracking-wide text-ink-400">
                   Example: {formatINRShort(r.investment)} held for {r.holdingYears} years
                 </p>
-                <p className="mt-1 flex items-baseline gap-2 font-display text-3xl font-extrabold text-emerald-600 dark:text-emerald-400">
+                <p className="mt-1 flex items-baseline gap-2 font-display text-3xl font-extrabold text-brand-600 dark:text-brand-300">
                   +{roi.totalReturnPercent.toFixed(0)}%
                   <span className="text-sm font-semibold text-ink-400">total return</span>
                 </p>

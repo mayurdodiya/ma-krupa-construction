@@ -14,7 +14,7 @@ const ICONS = { ShieldCheck, Landmark, FileCheck2, CalendarClock, Ruler, Scale }
 export default function Rera() {
   usePageMeta(
     `RERA Certification — ${site.name}`,
-    'Gujarat RERA registration numbers for every Maa Krupa Construction project, our compliance commitments, and how to verify us on the regulator portal.',
+    'Gujarat RERA registration numbers for every Maa Krupa Group project, our compliance commitments, and how to verify us on the regulator portal.',
   );
 
   return (
@@ -51,7 +51,7 @@ export default function Rera() {
               const Icon = ICONS[c.icon] ?? ShieldCheck;
               return (
                 <RevealItem key={c.title} className="h-full">
-                  <div className="group h-full rounded-2xl border border-ink-100 bg-white p-6 transition-all duration-400 hover:-translate-y-1 hover:border-brand-300 hover:shadow-soft dark:border-ink-800 dark:bg-ink-900 dark:hover:border-brand-700">
+                  <div className="group h-full rounded-2xl border border-ink-100 bg-white p-6 transition-all duration-400 hover:-translate-y-1 hover:border-brand-500 hover:shadow-soft dark:border-ink-800 dark:bg-ink-900 dark:hover:border-brand-700">
                     <span className="grid h-11 w-11 place-items-center rounded-xl bg-brand-50 text-brand-600 transition-colors group-hover:bg-brand-600 group-hover:text-white dark:bg-brand-950 dark:text-brand-400">
                       <Icon className="h-5 w-5" />
                     </span>
@@ -102,7 +102,7 @@ export default function Rera() {
                         <span
                           className={`inline-flex items-center gap-1.5 rounded-md px-2.5 py-1 text-[11px] font-bold uppercase tracking-wide ring-1 ring-inset ${
                             c.status === 'Active'
-                              ? 'bg-emerald-50 text-emerald-700 ring-emerald-600/20 dark:bg-emerald-950 dark:text-emerald-300'
+                              ? 'bg-brand-50 text-brand-700 ring-brand-600/20 dark:bg-brand-950 dark:text-brand-300'
                               : 'bg-ink-100 text-ink-600 ring-ink-300/40 dark:bg-ink-800 dark:text-ink-300'
                           }`}
                         >

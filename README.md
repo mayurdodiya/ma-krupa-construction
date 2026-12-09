@@ -1,9 +1,9 @@
 <<<<<<< HEAD
 # ma-krupa-construction
 =======
-# Ma Krupa Construction
+# Maa Krupa Group
 
-Marketing website for Ma Krupa Construction, Surat. React + Vite SPA, all content
+Marketing website for Maa Krupa Group, Surat. React + Vite SPA, all content
 driven from JSON files, same architecture as the jal-Impex project.
 
 ## Stack

@@ -73,7 +73,7 @@ export default function Projects() {
 
   usePageMeta(
     `Projects — ${site.name}`,
-    'Browse running, upcoming and completed commercial, industrial, residential and farmhouse projects by Maa Krupa Construction.',
+    'Browse running, upcoming and completed commercial, industrial, residential and farmhouse projects by Maa Krupa Group.',
   );
 
   return (

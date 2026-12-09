@@ -6,7 +6,7 @@ export function SectionHeading({ eyebrow, title, subtitle, align = 'center', lig
     <Reveal className={`max-w-3xl ${centered ? 'mx-auto text-center' : ''}`}>
       {eyebrow && (
         <span className={`eyebrow ${light ? 'text-brand-300' : ''}`}>
-          <span className={`h-px w-6 ${light ? 'bg-brand-300' : 'bg-brand-600 dark:bg-brand-400'}`} />
+          <span className={`h-px w-6 ${light ? 'bg-brand-300' : 'bg-brand-600 dark:bg-brand-500'}`} />
           {eyebrow}
         </span>
       )}

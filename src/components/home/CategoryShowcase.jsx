@@ -21,7 +21,7 @@ export function CategoryShowcase() {
   const [active, setActive] = useState(null);
 
   return (
-    <section id="segments" className="panel-dark curtain-top relative overflow-hidden py-24 sm:py-28">
+    <section id="segments" className="panel-dark curtain-top relative -mt-8 overflow-hidden py-24 sm:py-28">
       <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gold-line opacity-40" />
 
       <div className="container-x relative">
@@ -92,7 +92,7 @@ export function CategoryShowcase() {
                     {/* Inner hairline frame, lifted forward. */}
                     <div
                       aria-hidden="true"
-                      className="pointer-events-none absolute inset-3 rounded-2xl border border-white/15 transition-colors duration-500 group-hover:border-brand-400/60"
+                      className="pointer-events-none absolute inset-3 rounded-2xl border border-white/15 transition-colors duration-500 group-hover:border-brand-500/60"
                       style={{ transform: 'translateZ(14px)' }}
                     />
 
@@ -102,7 +102,7 @@ export function CategoryShowcase() {
                       style={{ transform: 'translateZ(26px)' }}
                     >
                       <div className="flex items-start justify-between">
-                        <span className="grid h-11 w-11 place-items-center rounded-full border border-white/20 bg-ink-950/50 text-brand-300 backdrop-blur-sm transition-all duration-500 group-hover:border-brand-400 group-hover:bg-brand-500 group-hover:text-ink-950">
+                        <span className="grid h-11 w-11 place-items-center rounded-full border border-white/20 bg-ink-950/50 text-brand-300 backdrop-blur-sm transition-all duration-500 group-hover:border-brand-500 group-hover:bg-brand-500 group-hover:text-ink-950">
                           <Icon className="h-[18px] w-[18px]" />
                         </span>
                         <span className="sec-index pt-1">0{i + 1}</span>

@@ -55,7 +55,7 @@ export function ProjectCard({ project, index = 0 }) {
               </span>
               <span className="mt-1.5 block h-[3px] w-full overflow-hidden rounded-full bg-white/20">
                 <motion.span
-                  className="block h-full rounded-full bg-brand-400"
+                  className="block h-full rounded-full bg-brand-500"
                   initial={reduce ? false : { width: 0 }}
                   whileInView={{ width: `${project.progress}%` }}
                   viewport={{ once: true, amount: 0.6 }}

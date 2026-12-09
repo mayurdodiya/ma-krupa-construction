@@ -259,7 +259,7 @@ export default function ProjectDetail() {
               <RevealGroup className="mt-5 grid grid-cols-2 gap-2.5 sm:grid-cols-3 lg:grid-cols-4" stagger={0.04}>
                 {project.amenities.map((a) => (
                   <RevealItem key={a} y={14}>
-                    <div className="group flex h-full items-center gap-2 rounded-xl border border-ink-100 bg-white px-3.5 py-3 transition-colors hover:border-brand-300 hover:bg-brand-50 dark:border-ink-800 dark:bg-ink-900 dark:hover:border-brand-700 dark:hover:bg-brand-950">
+                    <div className="group flex h-full items-center gap-2 rounded-xl border border-ink-100 bg-white px-3.5 py-3 transition-colors hover:border-brand-500 hover:bg-brand-50 dark:border-ink-800 dark:bg-ink-900 dark:hover:border-brand-700 dark:hover:bg-brand-950">
                       <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-brand-500 transition-transform group-hover:scale-150" />
                       <span className="text-[13px] font-semibold text-ink-700 dark:text-ink-200">{a}</span>
                     </div>
@@ -325,7 +325,7 @@ export default function ProjectDetail() {
                     href={waLink(projectEnquiry(project))}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="btn w-full bg-[#25D366] text-white hover:brightness-95"
+                    className="btn w-full bg-brand-500 text-white hover:brightness-95"
                   >
                     <MessageCircle className="h-4 w-4" />
                     Enquire on WhatsApp
@@ -338,7 +338,7 @@ export default function ProjectDetail() {
                   {project.priceFrom > 0 && project.status !== 'completed' && (
                     <Link
                       to="/calculators?tab=emi"
-                      className="mt-3 flex items-center justify-between gap-3 rounded-xl border border-ink-100 bg-ink-50/60 px-4 py-3 transition-colors hover:border-brand-300 dark:border-ink-800 dark:bg-ink-900/50"
+                      className="mt-3 flex items-center justify-between gap-3 rounded-xl border border-ink-100 bg-ink-50/60 px-4 py-3 transition-colors hover:border-brand-500 dark:border-ink-800 dark:bg-ink-900/50"
                     >
                       <span className="flex items-center gap-2.5">
                         <Calculator className="h-4 w-4 text-brand-600 dark:text-brand-400" />
@@ -357,7 +357,8 @@ export default function ProjectDetail() {
                 </div>
               </div>
 
-              {/* RERA */}
+              {/* RERA card hidden for now — remove `false &&` to show it again. */}
+              {false && (
               <div className="rounded-2xl border border-brand-200 bg-brand-50 p-5 dark:border-brand-800 dark:bg-brand-950/50">
                 <p className="flex items-center gap-2 text-xs font-bold uppercase tracking-wide text-brand-700 dark:text-brand-300">
                   <ShieldCheck className="h-4 w-4" />
@@ -374,6 +375,7 @@ export default function ProjectDetail() {
                   <ArrowRight className="h-3.5 w-3.5" />
                 </Link>
               </div>
+              )}
 
               {/* Investment snapshot */}
               <div className="rounded-2xl border border-ink-100 bg-white p-5 dark:border-ink-800 dark:bg-ink-900">
@@ -387,7 +389,7 @@ export default function ProjectDetail() {
                   </div>
                   <div className="flex items-center justify-between gap-3">
                     <dt className="muted">Appreciation</dt>
-                    <dd className="font-bold text-emerald-600 dark:text-emerald-400">
+                    <dd className="font-bold text-brand-600 dark:text-brand-300">
                       {project.appreciationRate}% p.a.
                     </dd>
                   </div>
@@ -412,7 +414,7 @@ export default function ProjectDetail() {
             <div className="flex flex-wrap items-end justify-between gap-4">
               <div>
                 <span className="eyebrow">
-                  <span className="h-px w-6 bg-brand-600 dark:bg-brand-400" />
+                  <span className="h-px w-6 bg-brand-600 dark:bg-brand-500" />
                   More in {category?.name}
                 </span>
                 <h2 className="mt-3 h-section !text-2xl">You may also like</h2>

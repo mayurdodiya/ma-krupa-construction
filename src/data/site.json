@@ -1,10 +1,10 @@
 {
-  "name": "Maa Krupa Construction",
+  "name": "Maa Krupa Group",
   "shortName": "Maa Krupa",
   "legalName": "Maa Krupa Construction Pvt. Ltd.",
   "tagline": "Building Trust, Delivering Landmarks",
   "slogan": "Commercial, industrial, residential and farmhouse developments crafted to last generations.",
-  "intro": "For over two decades Maa Krupa Construction has been shaping Gujarat's skyline with RERA-registered developments built on engineering discipline, transparent dealing and on-time possession.",
+  "intro": "For over two decades Maa Krupa Group has been shaping Gujarat's skyline with RERA-registered developments built on engineering discipline, transparent dealing and on-time possession.",
   "foundedYear": 2004,
   "logo": "/images/logo/ma-krupa-logo.png",
   "logoMark": "/images/logo/ma-krupa-mark.png",
@@ -35,7 +35,7 @@
     "youtube": "https://youtube.com/"
   },
   "businessLinks": {
-    "importExport": "https://maakrupaexport.netlify.app/",
+    "importExport": "http://localhost:5174/",
     "perfume": ""
   },
   "stats": [

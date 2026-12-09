@@ -57,7 +57,7 @@ export function VideoShowcase() {
   const scale = useTransform(scrollYProgress, [0, 0.5, 1], [0.94, 1, 0.97]);
 
   return (
-    <section id="story" ref={ref} className="panel-dark curtain-top relative overflow-hidden py-24 sm:py-32">
+    <section id="story" ref={ref} className="panel-dark curtain-top relative -mt-8 overflow-hidden py-24 sm:py-32">
       <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-grid-lines bg-[size:56px_56px] opacity-[0.14]" />
       <div aria-hidden="true" className="pointer-events-none absolute -top-32 start-1/4 h-96 w-96 rounded-full bg-brand-500/20 blur-[100px]" />
       <div aria-hidden="true" className="pointer-events-none absolute -bottom-32 end-1/4 h-96 w-96 rounded-full bg-sky-400/15 blur-[100px]" />
@@ -82,7 +82,7 @@ export function VideoShowcase() {
             className="preserve-3d relative mx-auto max-w-6xl"
             style={reduce ? undefined : { rotateX, scale, transformOrigin: 'center bottom' }}
           >
-            <div className="group relative aspect-video w-full overflow-hidden rounded-2xl border border-white/15 bg-black shadow-glow ring-1 ring-white/5">
+            <div className="group relative aspect-video w-full overflow-hidden rounded-2xl border border-white/15 bg-ink-950 shadow-glow ring-1 ring-white/5">
               {videoExists ? (
                 <>
                   <video
@@ -95,18 +95,18 @@ export function VideoShowcase() {
                     playsInline
                     preload="metadata"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-black/10 opacity-0 transition-opacity duration-500 group-hover:opacity-100" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-ink-950/70 via-transparent to-ink-950/10 opacity-0 transition-opacity duration-500 group-hover:opacity-100" />
 
                   <button
                     type="button"
                     onClick={() => setMuted((m) => !m)}
                     aria-label={muted ? 'Unmute showreel' : 'Mute showreel'}
-                    className="absolute end-4 top-4 grid h-11 w-11 place-items-center rounded-full bg-black/40 text-white backdrop-blur-md ring-1 ring-white/25 transition-all duration-300 hover:bg-brand-500"
+                    className="absolute end-4 top-4 grid h-11 w-11 place-items-center rounded-full bg-ink-950/40 text-white backdrop-blur-md ring-1 ring-white/25 transition-all duration-300 hover:bg-brand-500"
                   >
                     {muted ? <VolumeX className="h-[18px] w-[18px]" /> : <Volume2 className="h-[18px] w-[18px]" />}
                   </button>
 
-                  <div className="pointer-events-none absolute inset-x-0 bottom-0 flex items-end justify-between gap-3 bg-gradient-to-t from-black/70 to-transparent p-5 opacity-0 transition-opacity duration-500 group-hover:opacity-100 sm:p-7">
+                  <div className="pointer-events-none absolute inset-x-0 bottom-0 flex items-end justify-between gap-3 bg-gradient-to-t from-ink-950/70 to-transparent p-5 opacity-0 transition-opacity duration-500 group-hover:opacity-100 sm:p-7">
                     <div>
                       <p className="flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-[0.2em] text-sky-300">
                         <Sparkles className="h-3 w-3" />
@@ -123,7 +123,7 @@ export function VideoShowcase() {
                     alt=""
                     className="h-full w-full object-cover opacity-80"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-black/50" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-ink-950/80 via-ink-950/20 to-ink-950/50" />
 
                   <div className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-3 p-5 sm:p-7">
                     <div>

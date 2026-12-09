@@ -63,7 +63,7 @@ export default function BookMeeting() {
 
   usePageMeta(
     `Book a Meeting — ${site.name}`,
-    'Book a site visit, an office meeting, a video call or a phone callback with the Maa Krupa Construction team.',
+    'Book a site visit, an office meeting, a video call or a phone callback with the Maa Krupa Group team.',
   );
 
   const submit = async (e) => {
@@ -103,7 +103,7 @@ export default function BookMeeting() {
               transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
               className="mx-auto max-w-xl rounded-2xl border border-ink-100 bg-white p-8 text-center shadow-soft dark:border-ink-800 dark:bg-ink-900"
             >
-              <span className="mx-auto grid h-16 w-16 place-items-center rounded-2xl bg-emerald-50 text-emerald-600 dark:bg-emerald-950 dark:text-emerald-400">
+              <span className="mx-auto grid h-16 w-16 place-items-center rounded-2xl bg-brand-50 text-brand-600 dark:bg-brand-950 dark:text-brand-300">
                 <PartyPopper className="h-8 w-8" />
               </span>
               <h2 className="mt-6 font-display text-2xl font-extrabold text-ink-900 dark:text-white">
@@ -204,7 +204,7 @@ export default function BookMeeting() {
                               className={`flex gap-3 rounded-xl border p-4 text-left transition-all ${
                                 active
                                   ? 'border-brand-600 bg-brand-50 ring-2 ring-brand-600/15 dark:bg-brand-950'
-                                  : 'border-ink-200 hover:border-brand-400 dark:border-ink-700'
+                                  : 'border-ink-200 hover:border-brand-500 dark:border-ink-700'
                               }`}
                             >
                               <span
@@ -270,7 +270,7 @@ export default function BookMeeting() {
                               className={`w-[68px] shrink-0 rounded-xl border py-3 text-center transition-all ${
                                 active
                                   ? 'border-brand-600 bg-brand-600 text-white'
-                                  : 'border-ink-200 hover:border-brand-400 dark:border-ink-700'
+                                  : 'border-ink-200 hover:border-brand-500 dark:border-ink-700'
                               }`}
                             >
                               <span className={`block text-[10px] font-bold uppercase ${active ? 'text-white/70' : 'text-ink-400'}`}>
@@ -299,7 +299,7 @@ export default function BookMeeting() {
                               className={`rounded-lg border py-2.5 text-xs font-bold transition-all ${
                                 active
                                   ? 'border-brand-600 bg-brand-600 text-white'
-                                  : 'border-ink-200 text-ink-600 hover:border-brand-400 dark:border-ink-700 dark:text-ink-300'
+                                  : 'border-ink-200 text-ink-600 hover:border-brand-500 dark:border-ink-700 dark:text-ink-300'
                               }`}
                             >
                               {s}
@@ -336,7 +336,7 @@ export default function BookMeeting() {
                       </div>
 
                       {error && (
-                        <p className="mt-4 rounded-lg bg-red-50 px-3 py-2 text-xs font-semibold text-red-600 dark:bg-red-950/50 dark:text-red-400">
+                        <p className="mt-4 rounded-lg bg-brand-50 px-3 py-2 text-xs font-semibold text-ink-900 dark:bg-brand-950/50 dark:text-brand-300">
                           {error}
                         </p>
                       )}

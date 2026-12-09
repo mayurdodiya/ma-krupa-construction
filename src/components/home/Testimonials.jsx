@@ -91,7 +91,7 @@ export function Testimonials() {
                   aria-label={`Testimonial ${i + 1}`}
                   aria-current={i === index}
                   className={`h-1.5 rounded-full transition-all duration-300 ${
-                    i === index ? 'w-7 bg-brand-600' : 'w-1.5 bg-ink-300 hover:bg-brand-400 dark:bg-ink-700'
+                    i === index ? 'w-7 bg-brand-600' : 'w-1.5 bg-ink-300 hover:bg-brand-500 dark:bg-ink-700'
                   }`}
                 />
               ))}

@@ -99,7 +99,7 @@ export default function Contact() {
           <RevealGroup className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4" stagger={0.07}>
             {CARDS.map((c) => {
               const Body = (
-                <div className="group h-full rounded-2xl border border-ink-100 bg-white p-6 transition-all duration-400 hover:-translate-y-1.5 hover:border-brand-300 hover:shadow-soft dark:border-ink-800 dark:bg-ink-900 dark:hover:border-brand-700">
+                <div className="group h-full rounded-2xl border border-ink-100 bg-white p-6 transition-all duration-400 hover:-translate-y-1.5 hover:border-brand-500 hover:shadow-soft dark:border-ink-800 dark:bg-ink-900 dark:hover:border-brand-700">
                   <span className="grid h-11 w-11 place-items-center rounded-xl bg-brand-50 text-brand-600 transition-colors group-hover:bg-brand-600 group-hover:text-white dark:bg-brand-950 dark:text-brand-400">
                     <c.icon className="h-5 w-5" />
                   </span>
@@ -128,7 +128,7 @@ export default function Contact() {
                       animate={{ opacity: 1, scale: 1 }}
                       className="py-10 text-center"
                     >
-                      <CheckCircle2 className="mx-auto h-14 w-14 text-emerald-500" />
+                      <CheckCircle2 className="mx-auto h-14 w-14 text-brand-500" />
                       <h2 className="mt-5 font-display text-xl font-extrabold text-ink-900 dark:text-white">
                         Message received
                       </h2>
@@ -173,7 +173,7 @@ export default function Contact() {
                       </div>
 
                       {error && (
-                        <p className="mt-4 rounded-lg bg-red-50 px-3 py-2 text-xs font-semibold text-red-600 dark:bg-red-950/50 dark:text-red-400">
+                        <p className="mt-4 rounded-lg bg-brand-50 px-3 py-2 text-xs font-semibold text-ink-900 dark:bg-brand-950/50 dark:text-brand-300">
                           {error}
                         </p>
                       )}

@@ -44,7 +44,7 @@ export function FloatingActions() {
               exit={{ opacity: 0, scale: 0.7 }}
               onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
               aria-label="Back to top"
-              className="grid h-11 w-11 place-items-center rounded-full border border-white/15 bg-ink-900/80 text-white/80 shadow-soft backdrop-blur-sm transition-all hover:-translate-y-0.5 hover:border-brand-400 hover:text-brand-300"
+              className="grid h-11 w-11 place-items-center rounded-full border border-white/15 bg-ink-900/80 text-white/80 shadow-soft backdrop-blur-sm transition-all hover:-translate-y-0.5 hover:border-brand-500 hover:text-brand-300"
             >
               <ArrowUp className="h-5 w-5" />
             </motion.button>
@@ -55,7 +55,7 @@ export function FloatingActions() {
           href={telLink}
           aria-label="Call now"
           title="Call now"
-          className="grid h-12 w-12 place-items-center rounded-full border border-white/15 bg-ink-900/80 text-white shadow-soft backdrop-blur-sm transition-all hover:-translate-y-1 hover:border-brand-400 hover:text-brand-300 sm:h-13 sm:w-13"
+          className="grid h-12 w-12 place-items-center rounded-full border border-white/15 bg-ink-900/80 text-white shadow-soft backdrop-blur-sm transition-all hover:-translate-y-1 hover:border-brand-500 hover:text-brand-300 sm:h-13 sm:w-13"
         >
           <Phone className="h-5 w-5" />
         </a>
@@ -66,9 +66,9 @@ export function FloatingActions() {
           rel="noopener noreferrer"
           aria-label="Chat on WhatsApp"
           title="Chat on WhatsApp"
-          className="relative grid h-12 w-12 place-items-center rounded-full bg-[#25D366] text-white shadow-[0_10px_30px_-10px_rgba(37,211,102,0.7)] transition-transform hover:-translate-y-1 sm:h-13 sm:w-13"
+          className="relative grid h-12 w-12 place-items-center rounded-full bg-brand-500 text-white shadow-[0_10px_30px_-10px_rgba(40,120,185,0.7)] transition-transform hover:-translate-y-1 sm:h-13 sm:w-13"
         >
-          <span aria-hidden="true" className="absolute inset-0 rounded-full bg-[#25D366] animate-pulse-ring" />
+          <span aria-hidden="true" className="absolute inset-0 rounded-full bg-brand-500 animate-pulse-ring" />
           <MessageCircle className="relative h-6 w-6" />
         </a>
 

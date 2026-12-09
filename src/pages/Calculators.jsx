@@ -22,7 +22,7 @@ export default function Calculators() {
 
   usePageMeta(
     `EMI and ROI Calculators — ${site.name}`,
-    'Work out your home loan EMI and your projected return on investment, pre-filled with real rates from Maa Krupa Construction projects.',
+    'Work out your home loan EMI and your projected return on investment, pre-filled with real rates from Maa Krupa Group projects.',
   );
 
   return (

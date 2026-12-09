@@ -65,10 +65,10 @@ const levelAt = (b) => {
   return `Floor ${Math.round(b)}`;
 };
 
-const MESH = 'rgba(126, 190, 158, 0.35)'; // scaffold safety mesh green
-const MESH_LINE = 'rgba(151, 214, 182, 0.9)';
-const STEEL = 'rgba(184, 196, 205, 0.95)'; // fresh rebar
-const HOARD = 'rgba(135, 206, 235, 0.28)';
+const MESH = 'rgba(40, 120, 185, 0.35)'; // scaffold safety mesh green
+const MESH_LINE = 'rgba(234, 243, 251, 0.9)';
+const STEEL = 'rgba(234, 243, 251, 0.95)'; // fresh rebar
+const HOARD = 'rgba(40, 120, 185, 0.28)';
 
 export function Tower3D() {
   const ref = useRef(null);
@@ -159,7 +159,7 @@ export function Tower3D() {
             {/* Ground shadow anchors the model in space. */}
             <div
               aria-hidden="true"
-              className="absolute bottom-[104px] h-20 w-64 rounded-[50%] bg-black/50 blur-2xl sm:bottom-[120px]"
+              className="absolute bottom-[104px] h-20 w-64 rounded-[50%] bg-ink-950/50 blur-2xl sm:bottom-[120px]"
             />
 
             <motion.div
@@ -192,36 +192,36 @@ export function Tower3D() {
               style={{ left: '44%', top: '3%' }}
             >
               {/* Mast + turntable */}
-              <line x1="30" y1="18" x2="30" y2="118" stroke="#87CEEB" strokeWidth="3" strokeLinecap="round" />
-              <circle cx="30" cy="20" r="4" fill="#0B6285" stroke="#5EA3C0" strokeWidth="1.5" />
-              <polygon points="24,26 30,15 36,26" fill="none" stroke="#5EA3C0" strokeWidth="1.5" strokeLinejoin="round" />
-              <rect x="26" y="6" width="8" height="10" rx="1.5" fill="#0B6285" stroke="#5EA3C0" strokeWidth="1.25" />
+              <line x1="30" y1="18" x2="30" y2="118" stroke="#2878B9" strokeWidth="3" strokeLinecap="round" />
+              <circle cx="30" cy="20" r="4" fill="#2878B9" stroke="#2878B9" strokeWidth="1.5" />
+              <polygon points="24,26 30,15 36,26" fill="none" stroke="#2878B9" strokeWidth="1.5" strokeLinejoin="round" />
+              <rect x="26" y="6" width="8" height="10" rx="1.5" fill="#2878B9" stroke="#2878B9" strokeWidth="1.25" />
               {/* Warning beacon */}
-              <circle className="animate-blink" cx="33" cy="4" r="1.8" fill="#FBBF24" />
+              <circle className="animate-blink" cx="33" cy="4" r="1.8" fill="#EAF3FB" />
 
               {/* Jib + counter-jib */}
-              <line x1="118" y1="18" x2="8" y2="18" stroke="#87CEEB" strokeWidth="2.5" strokeLinecap="round" />
-              <line x1="30" y1="18" x2="64" y2="18" stroke="#5EA3C0" strokeWidth="1" />
-              <line x1="24" y1="4" x2="10" y2="-2" stroke="#5EA3C0" strokeWidth="1.25" />
-              <rect x="8" y="20" width="7" height="3.5" fill="#0B6285" stroke="#87CEEB" strokeWidth="0.75" />
-              <rect x="10" y="24.5" width="5" height="3.5" fill="#0B6285" stroke="#87CEEB" strokeWidth="0.75" />
+              <line x1="118" y1="18" x2="8" y2="18" stroke="#2878B9" strokeWidth="2.5" strokeLinecap="round" />
+              <line x1="30" y1="18" x2="64" y2="18" stroke="#2878B9" strokeWidth="1" />
+              <line x1="24" y1="4" x2="10" y2="-2" stroke="#2878B9" strokeWidth="1.25" />
+              <rect x="8" y="20" width="7" height="3.5" fill="#2878B9" stroke="#2878B9" strokeWidth="0.75" />
+              <rect x="10" y="24.5" width="5" height="3.5" fill="#2878B9" stroke="#2878B9" strokeWidth="0.75" />
               {/* Jib ties */}
-              <line x1="30" y1="15" x2="62" y2="18" stroke="#5EA3C0" strokeWidth="1" />
-              <line x1="30" y1="15" x2="96" y2="18" stroke="#5EA3C0" strokeWidth="1" />
+              <line x1="30" y1="15" x2="62" y2="18" stroke="#2878B9" strokeWidth="1" />
+              <line x1="30" y1="15" x2="96" y2="18" stroke="#2878B9" strokeWidth="1" />
               {/* Trolley */}
-              <rect x="82" y="13" width="7" height="4" rx="1" fill="#9FDAEC" stroke="#5EA3C0" strokeWidth="1" />
+              <rect x="82" y="13" width="7" height="4" rx="1" fill="#EAF3FB" stroke="#2878B9" strokeWidth="1" />
 
               {!reduce && (
                 <motion.g style={{ transform: hookTransform }}>
                   {/* Hoist line + hook */}
-                  <line x1="85.5" y1="18" x2="85.5" y2="30" stroke="#87CEEB" strokeWidth="1.25" strokeLinecap="round" />
-                  <path d="M82.5 30 h6 v3 a3.5 3.5 0 0 1 -6 0 z" fill="none" stroke="#87CEEB" strokeWidth="1.5" />
+                  <line x1="85.5" y1="18" x2="85.5" y2="30" stroke="#2878B9" strokeWidth="1.25" strokeLinecap="round" />
+                  <path d="M82.5 30 h6 v3 a3.5 3.5 0 0 1 -6 0 z" fill="none" stroke="#2878B9" strokeWidth="1.5" />
                   {/* Concrete skip */}
                   <motion.g style={{ opacity: loadOpacity }}>
-                    <line x1="85.5" y1="33" x2="85.5" y2="38" stroke="#87CEEB" strokeWidth="1" strokeLinecap="round" />
-                    <line x1="82" y1="34.5" x2="89" y2="34.5" stroke="#5EA3C0" strokeWidth="1" strokeLinecap="round" />
-                    <rect x="81" y="39" width="9" height="7" rx="1.5" fill="#0B6285" stroke="#87CEEB" strokeWidth="1" />
-                    <rect x="83" y="41" width="5" height="3" rx="0.75" fill="#9FDAEC" />
+                    <line x1="85.5" y1="33" x2="85.5" y2="38" stroke="#2878B9" strokeWidth="1" strokeLinecap="round" />
+                    <line x1="82" y1="34.5" x2="89" y2="34.5" stroke="#2878B9" strokeWidth="1" strokeLinecap="round" />
+                    <rect x="81" y="39" width="9" height="7" rx="1.5" fill="#2878B9" stroke="#2878B9" strokeWidth="1" />
+                    <rect x="83" y="41" width="5" height="3" rx="0.75" fill="#EAF3FB" />
                   </motion.g>
                 </motion.g>
               )}
@@ -269,7 +269,7 @@ function SiteDressing() {
       style={{
         left, top, width: 0, height: 0,
         borderLeft: '5px solid transparent', borderRight: '5px solid transparent',
-        borderBottom: '10px solid rgba(245, 158, 11, 0.85)', transform: 'translateZ(0.5px)',
+        borderBottom: '10px solid rgba(234, 243, 251, 0.85)', transform: 'translateZ(0.5px)',
       }}
     />
   );
@@ -292,7 +292,7 @@ function SiteDressing() {
             left: -(PLOT + 20) / 2 + cx * (PLOT + 20), top: -(PLOT + 20) / 2 + cy * (PLOT + 20),
             transform: 'translateZ(-1.8px)',
             marginLeft: cx ? -6 : 0, marginTop: cy ? -6 : 0,
-            background: 'rgba(135, 206, 235, 0.6)',
+            background: 'rgba(40, 120, 185, 0.6)',
           }}
         />
       ))}
@@ -313,14 +313,14 @@ function SiteDressing() {
         style={{
           width: 42, height: 36, left: -half + 2, top: half - 52,
           transform: 'translateZ(-6px)',
-          background: 'linear-gradient(180deg, rgba(11, 98, 133, 0.38), rgba(11, 20, 24, 0.6))',
-          border: '1px solid rgba(135, 206, 235, 0.3)',
+          background: 'linear-gradient(180deg, rgba(40, 120, 185, 0.38), rgba(18, 59, 102, 0.6))',
+          border: '1px solid rgba(40, 120, 185, 0.3)',
         }}
       >
         <div
           className="absolute inset-0"
           style={{
-            background: 'repeating-linear-gradient(0deg, transparent 0 7px, rgba(9, 80, 104, 0.55) 7px 9px)',
+            background: 'repeating-linear-gradient(0deg, transparent 0 7px, rgba(18, 59, 102, 0.55) 7px 9px)',
           }}
         />
       </div>
@@ -339,8 +339,8 @@ function SiteDressing() {
             }}
           />
         ))}
-        <div className="absolute" style={{ left: 10, top: -1, width: 3, height: 11, transform: 'translateZ(2px)', background: 'rgba(184, 196, 205, 0.7)', borderRadius: 1 }} />
-        <div className="absolute" style={{ left: 30, top: -1, width: 3, height: 11, transform: 'translateZ(2px)', background: 'rgba(184, 196, 205, 0.7)', borderRadius: 1 }} />
+        <div className="absolute" style={{ left: 10, top: -1, width: 3, height: 11, transform: 'translateZ(2px)', background: 'rgba(234, 243, 251, 0.7)', borderRadius: 1 }} />
+        <div className="absolute" style={{ left: 30, top: -1, width: 3, height: 11, transform: 'translateZ(2px)', background: 'rgba(234, 243, 251, 0.7)', borderRadius: 1 }} />
       </div>
 
       {/* Brick stack. */}
@@ -350,7 +350,7 @@ function SiteDressing() {
           style={{
             width: 30, height: 10, left: -15, top: 0,
             background:
-              'linear-gradient(180deg, rgba(70, 40, 30, 0) 0 6px, rgba(70, 40, 30, 0.55) 6px 7px), repeating-linear-gradient(90deg, #A85A45 0 13px, #93493A 13px 17px)',
+              'linear-gradient(180deg, rgba(18, 59, 102, 0) 0 6px, rgba(18, 59, 102, 0.55) 6px 7px), repeating-linear-gradient(90deg, #123B66 0 13px, #123B66 13px 17px)',
             transform: 'translateZ(1px)', borderRadius: 1,
           }}
         />
@@ -359,7 +359,7 @@ function SiteDressing() {
           style={{
             width: 20, height: 7, left: -10, top: -3,
             background:
-              'linear-gradient(180deg, rgba(70, 40, 30, 0) 0 4px, rgba(70, 40, 30, 0.55) 4px 5px), repeating-linear-gradient(90deg, #A85A45 0 12px, #93493A 12px 15px)',
+              'linear-gradient(180deg, rgba(18, 59, 102, 0) 0 4px, rgba(18, 59, 102, 0.55) 4px 5px), repeating-linear-gradient(90deg, #123B66 0 12px, #123B66 12px 15px)',
             transform: 'translateZ(2px)', borderRadius: 1,
           }}
         />
@@ -371,32 +371,32 @@ function SiteDressing() {
         style={{
           left: -half + 62, top: half - 14,
           width: 26, height: 13,
-          background: 'radial-gradient(circle at 50% 40%, rgba(214, 196, 160, 0.92), rgba(198, 178, 140, 0.5) 58%, transparent 74%)',
+          background: 'radial-gradient(circle at 50% 40%, rgba(234, 243, 251, 0.92), rgba(234, 243, 251, 0.5) 58%, transparent 74%)',
           transform: 'translateZ(0.4px)',
         }}
       />
 
       {/* Precast slabs stacked by the hoarding. */}
       <div className="absolute" style={{ left: half - 132, top: half - 20, transformStyle: 'preserve-3d' }}>
-        <div className="absolute" style={{ width: 26, height: 18, transform: 'translateZ(1px)', background: 'rgba(214, 227, 233, 0.22)', border: '1px solid rgba(135, 206, 235, 0.35)', borderRadius: 1 }} />
-        <div className="absolute" style={{ width: 20, height: 13, left: 3, top: 3, transform: 'translateZ(2.6px)', background: 'rgba(214, 227, 233, 0.3)', border: '1px solid rgba(135, 206, 235, 0.4)', borderRadius: 1 }} />
+        <div className="absolute" style={{ width: 26, height: 18, transform: 'translateZ(1px)', background: 'rgba(234, 243, 251, 0.22)', border: '1px solid rgba(40, 120, 185, 0.35)', borderRadius: 1 }} />
+        <div className="absolute" style={{ width: 20, height: 13, left: 3, top: 3, transform: 'translateZ(2.6px)', background: 'rgba(234, 243, 251, 0.3)', border: '1px solid rgba(40, 120, 185, 0.4)', borderRadius: 1 }} />
       </div>
 
       {/* Transit-mixer, parked (plan view: cab + drum + chute). */}
       <div className="absolute" style={{ left: half - 54, top: half - 26, transformStyle: 'preserve-3d' }}>
-        <div className="absolute" style={{ width: 48, height: 17, transform: 'translateZ(0.4px)', background: 'rgba(0, 0, 0, 0.28)', borderRadius: 4, top: 2, left: 1 }} />
-        <div className="absolute" style={{ width: 48, height: 17, transform: 'translateZ(1px)', background: 'rgba(135, 206, 235, 0.14)', border: '1px solid rgba(135, 206, 235, 0.4)', borderRadius: 3 }} />
+        <div className="absolute" style={{ width: 48, height: 17, transform: 'translateZ(0.4px)', background: 'rgba(18, 59, 102, 0.28)', borderRadius: 4, top: 2, left: 1 }} />
+        <div className="absolute" style={{ width: 48, height: 17, transform: 'translateZ(1px)', background: 'rgba(40, 120, 185, 0.14)', border: '1px solid rgba(40, 120, 185, 0.4)', borderRadius: 3 }} />
         <div
           className="absolute"
           style={{
             width: 13, height: 13, left: 5, top: 2,
             borderRadius: '50%',
-            background: 'radial-gradient(circle at 38% 38%, rgba(135, 206, 235, 0.65), rgba(11, 98, 133, 0.35) 70%)',
-            border: '1px solid rgba(135, 206, 235, 0.65)', transform: 'translateZ(3px)',
+            background: 'radial-gradient(circle at 38% 38%, rgba(40, 120, 185, 0.65), rgba(40, 120, 185, 0.35) 70%)',
+            border: '1px solid rgba(40, 120, 185, 0.65)', transform: 'translateZ(3px)',
           }}
         />
-        <div className="absolute" style={{ width: 12, height: 9, left: 34, top: 4, transform: 'translateZ(2px)', background: 'rgba(244, 251, 253, 0.35)', border: '1px solid rgba(135, 206, 235, 0.55)', borderRadius: 2 }} />
-        <div className="absolute" style={{ width: 9, height: 3.5, left: 27, top: 5, transform: 'translateZ(2px) rotate(-8deg)', background: 'rgba(159, 218, 236, 0.7)', borderRadius: 1.5 }} />
+        <div className="absolute" style={{ width: 12, height: 9, left: 34, top: 4, transform: 'translateZ(2px)', background: 'rgba(255, 255, 255, 0.35)', border: '1px solid rgba(40, 120, 185, 0.55)', borderRadius: 2 }} />
+        <div className="absolute" style={{ width: 9, height: 3.5, left: 27, top: 5, transform: 'translateZ(2px) rotate(-8deg)', background: 'rgba(234, 243, 251, 0.7)', borderRadius: 1.5 }} />
       </div>
       <Cone left={half - 22} top={half - 6} />
 
@@ -458,10 +458,10 @@ function FloorBox({ index, built, reduce }) {
     return placed * on * (1 - gone);
   });
 
-  const topBg = useTransform(poured, (v) => `rgba(120, 188, 216, ${0.06 + v * 0.16})`);
-  const topBorder = useTransform(poured, (v) => `rgba(135, 206, 235, ${0.85 - v * 0.35})`);
-  const wallBg = useTransform(poured, (v) => `rgba(21, 33, 40, ${0.5 + v * 0.42})`);
-  const wallBorder = useTransform(poured, (v) => `rgba(120, 188, 216, ${0.6 - v * 0.24})`);
+  const topBg = useTransform(poured, (v) => `rgba(234, 243, 251, ${0.06 + v * 0.16})`);
+  const topBorder = useTransform(poured, (v) => `rgba(234, 243, 251, ${0.85 - v * 0.35})`);
+  const wallBg = useTransform(poured, (v) => `rgba(18, 59, 102, ${0.5 + v * 0.42})`);
+  const wallBorder = useTransform(poured, (v) => `rgba(234, 243, 251, ${0.6 - v * 0.24})`);
 
   if (reduce) {
     const staticZ = centerZ;
@@ -471,7 +471,7 @@ function FloorBox({ index, built, reduce }) {
           className="absolute rounded-[1px] border"
           style={{
             left: -half, top: -half, width: size, height: size,
-            background: 'rgba(120,188,216,0.16)', borderColor: 'rgba(135,206,235,0.5)',
+            background: 'rgba(40, 120, 185,0.16)', borderColor: 'rgba(40, 120, 185,0.5)',
             transform: `translateZ(${FLOOR_H / 2}px)`,
           }}
         />
@@ -479,7 +479,7 @@ function FloorBox({ index, built, reduce }) {
           className="absolute border"
           style={{
             left: -FLOOR_H / 2, top: -half, width: FLOOR_H, height: size,
-            background: 'rgba(21,33,40,0.92)', borderColor: 'rgba(120,188,216,0.36)',
+            background: 'rgba(18, 59, 102,0.92)', borderColor: 'rgba(40, 120, 185,0.36)',
             transform: `rotateY(90deg) translateZ(${half}px)`,
           }}
         />
@@ -487,7 +487,7 @@ function FloorBox({ index, built, reduce }) {
           className="absolute border"
           style={{
             left: -half, top: -FLOOR_H / 2, width: size, height: FLOOR_H,
-            background: 'rgba(21,33,40,0.8)', borderColor: 'rgba(120,188,216,0.3)',
+            background: 'rgba(18, 59, 102,0.8)', borderColor: 'rgba(40, 120, 185,0.3)',
             transform: `rotateX(-90deg) translateZ(${half}px)`,
           }}
         />
@@ -554,7 +554,7 @@ function FloorBox({ index, built, reduce }) {
         style={{
           left: -half - 5, top: -half - 5, width: size + 10, height: size + 10,
           opacity: active, borderRadius: 2,
-          border: '1px solid rgba(135, 206, 235, 0.55)',
+          border: '1px solid rgba(40, 120, 185, 0.55)',
           transform: `translateZ(${FLOOR_H / 2 + 2}px)`,
         }}
       />
@@ -566,7 +566,7 @@ function FloorBox({ index, built, reduce }) {
           left: -half, top: -FLOOR_H / 2 - 3, width: size, height: FLOOR_H + 6,
           opacity: scaffold, transform: frontScafTransform,
           background: `repeating-linear-gradient(90deg, ${MESH_LINE} 0 2px, transparent 2px 13px), repeating-linear-gradient(45deg, ${MESH} 0 2px, transparent 2px 9px)`,
-          border: '1px solid rgba(126, 190, 158, 0.45)',
+          border: '1px solid rgba(40, 120, 185, 0.45)',
         }}
       />
       <motion.div
@@ -575,7 +575,7 @@ function FloorBox({ index, built, reduce }) {
           left: -FLOOR_H / 2 - 3, top: -half, width: FLOOR_H + 6, height: size,
           opacity: scaffold, transform: rightScafTransform,
           background: `repeating-linear-gradient(0deg, ${MESH_LINE} 0 2px, transparent 2px 13px), repeating-linear-gradient(45deg, ${MESH} 0 2px, transparent 2px 9px)`,
-          border: '1px solid rgba(126, 190, 158, 0.45)',
+          border: '1px solid rgba(40, 120, 185, 0.45)',
         }}
       />
     </motion.div>

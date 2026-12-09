@@ -21,7 +21,7 @@ export function ReraStrip() {
             const Icon = ICONS[c.icon] ?? ShieldCheck;
             return (
               <RevealItem key={c.title} className="h-full">
-                <div className="group flex h-full gap-4 rounded-2xl border border-ink-100 bg-white p-5 transition-all duration-400 hover:-translate-y-1 hover:border-brand-300 hover:shadow-soft dark:border-ink-800 dark:bg-ink-900 dark:hover:border-brand-700">
+                <div className="group flex h-full gap-4 rounded-2xl border border-ink-100 bg-white p-5 transition-all duration-400 hover:-translate-y-1 hover:border-brand-500 hover:shadow-soft dark:border-ink-800 dark:bg-ink-900 dark:hover:border-brand-700">
                   <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-brand-50 text-brand-600 transition-colors duration-400 group-hover:bg-brand-600 group-hover:text-white dark:bg-brand-950 dark:text-brand-400">
                     <Icon className="h-5 w-5" />
                   </span>

@@ -87,7 +87,7 @@ function HeroCarousel({ index, onIndexChange, paused, onPausedChange }) {
               >
                 <span
                   className={`h-1.5 rounded-full transition-all duration-500 ${
-                    i === index ? 'w-6 bg-sky-300 shadow-[0_0_10px_rgba(56,189,248,0.5)]' : 'w-1.5 bg-white/50 group-hover:bg-white/80'
+                    i === index ? 'w-6 bg-sky-300 shadow-[0_0_10px_rgba(40,120,185,0.5)]' : 'w-1.5 bg-white/50 group-hover:bg-white/80'
                   }`}
                 />
               </button>
@@ -98,7 +98,7 @@ function HeroCarousel({ index, onIndexChange, paused, onPausedChange }) {
             type="button"
             onClick={() => goTo((index - 1 + count) % count)}
             aria-label="Previous slide"
-            className="absolute start-3 top-1/2 z-10 hidden h-11 w-11 -translate-y-1/2 place-items-center rounded-full border border-white/30 bg-white/8 text-white backdrop-blur-md transition-all hover:border-sky-300 hover:bg-white/15 hover:shadow-[0_0_20px_rgba(56,189,248,0.2)] sm:grid"
+            className="absolute start-3 top-1/2 z-10 hidden h-11 w-11 -translate-y-1/2 place-items-center rounded-full border border-white/30 bg-white/8 text-white backdrop-blur-md transition-all hover:border-sky-300 hover:bg-white/15 hover:shadow-[0_0_20px_rgba(40,120,185,0.2)] sm:grid"
           >
             <ChevronLeft className="h-5 w-5" />
           </button>
@@ -106,7 +106,7 @@ function HeroCarousel({ index, onIndexChange, paused, onPausedChange }) {
             type="button"
             onClick={() => goTo((index + 1) % count)}
             aria-label="Next slide"
-            className="absolute end-3 top-1/2 z-10 hidden h-11 w-11 -translate-y-1/2 place-items-center rounded-full border border-white/30 bg-white/8 text-white backdrop-blur-md transition-all hover:border-sky-300 hover:bg-white/15 hover:shadow-[0_0_20px_rgba(56,189,248,0.2)] sm:grid"
+            className="absolute end-3 top-1/2 z-10 hidden h-11 w-11 -translate-y-1/2 place-items-center rounded-full border border-white/30 bg-white/8 text-white backdrop-blur-md transition-all hover:border-sky-300 hover:bg-white/15 hover:shadow-[0_0_20px_rgba(40,120,185,0.2)] sm:grid"
           >
             <ChevronRight className="h-5 w-5" />
           </button>
@@ -178,16 +178,16 @@ export function Hero() {
             initial={reduce ? false : { opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.15 }}
-            style={{ textShadow: '0 0 15px rgba(56,189,248,0.5)' }}
+            style={{ textShadow: '0 0 15px rgba(40, 120, 185,0.5)' }}
           >
             <span className="h-px w-10 bg-sky-300" />
             Welcome to {site.shortName}
           </motion.p>
 
-          <h1 className="mt-6 h-hero !text-white" style={{ textShadow: '0 2px 10px rgba(0,0,0,0.3)' }}>
+          <h1 className="mt-6 h-hero !text-white" style={{ textShadow: '0 2px 10px rgba(18, 59, 102,0.3)' }}>
             <WordReveal text="A New Era of" delay={0.3} />
             <br />
-            <span className="italic text-sky-300" style={{ textShadow: '0 2px 15px rgba(56,189,248,0.4)' }}>
+            <span className="italic text-sky-300" style={{ textShadow: '0 2px 15px rgba(40, 120, 185,0.4)' }}>
               <WordReveal text="Building Trust" delay={0.55} />
             </span>
           </h1>
@@ -197,7 +197,7 @@ export function Hero() {
             initial={reduce ? false : { opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.9 }}
-            style={{ textShadow: '0 1px 8px rgba(0,0,0,0.2)' }}
+            style={{ textShadow: '0 1px 8px rgba(18, 59, 102,0.2)' }}
           >
             {site.intro}
           </motion.p>
@@ -209,8 +209,8 @@ export function Hero() {
             transition={{ duration: 0.8, delay: 1.05 }}
           >
             <Magnetic>
-              <a href="#story" className="btn-outline-invert group !px-6 !py-3 hover:shadow-[0_0_25px_rgba(56,189,248,0.2)]">
-                <span className="grid h-9 w-9 place-items-center rounded-full bg-brand-500 text-white transition-all duration-500 group-hover:scale-110 group-hover:bg-brand-400">
+              <a href="#story" className="btn-outline-invert group !px-6 !py-3 hover:shadow-[0_0_25px_rgba(40,120,185,0.2)]">
+                <span className="grid h-9 w-9 place-items-center rounded-full bg-brand-500 text-white transition-all duration-500 group-hover:scale-110 group-hover:bg-brand-500">
                   <PlayCircle className="h-5 w-5" />
                 </span>
                 Watch Our Story
@@ -218,7 +218,7 @@ export function Hero() {
             </Magnetic>
 
             <Magnetic>
-              <Link to="/projects" className="btn-primary group hover:shadow-[0_0_25px_rgba(56,189,248,0.3)]">
+              <Link to="/projects" className="btn-primary group hover:shadow-[0_0_25px_rgba(40,120,185,0.3)]">
                 Explore Projects
                 <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1.5" />
               </Link>
@@ -242,7 +242,7 @@ export function Hero() {
               >
                 <Link
                   to={`/projects?category=${c.id}`}
-                  className="group relative flex h-full items-center justify-between gap-2 overflow-hidden rounded-xl border border-white/20 bg-white/[0.08] px-4 py-3.5 backdrop-blur-md transition-all duration-500 hover:border-sky-300/80 hover:bg-white/[0.15] hover:shadow-[0_0_20px_rgba(56,189,248,0.15)]"
+                  className="group relative flex h-full items-center justify-between gap-2 overflow-hidden rounded-xl border border-white/20 bg-white/[0.08] px-4 py-3.5 backdrop-blur-md transition-all duration-500 hover:border-sky-300/80 hover:bg-white/[0.15] hover:shadow-[0_0_20px_rgba(40,120,185,0.15)]"
                 >
                   <span className="text-[13px] font-semibold text-white/95 transition-colors group-hover:text-white">
                     {c.name}

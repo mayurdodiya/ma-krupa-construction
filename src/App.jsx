@@ -54,7 +54,7 @@ export default function App() {
                   <Route path="/our-business" element={<OurBusiness />} />
                   <Route path="/calculators" element={<Calculators />} />
                   <Route path="/book-meeting" element={<BookMeeting />} />
-                  <Route path="/rera" element={<Rera />} />
+                  {/* RERA page hidden for now — restore this route to show it again. */}
                   <Route path="/about" element={<About />} />
                   <Route path="/contact" element={<Contact />} />
                   <Route path="*" element={<NotFound />} />

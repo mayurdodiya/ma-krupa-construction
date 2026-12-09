@@ -54,7 +54,7 @@ const NAV = [
   },
   { label: 'Services', to: '/products' },
   { label: 'Calculators', to: '/calculators' },
-  { label: 'RERA', to: '/rera' },
+  // RERA nav link hidden for now: { label: 'RERA', to: '/rera' },
   { label: 'About', to: '/about' },
   { label: 'Contact', to: '/contact' },
 ];
@@ -162,7 +162,7 @@ function SearchOverlay({ open, onClose }) {
                     initial={{ opacity: 0, y: 10 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.3, delay: i * 0.05 }}
-                    className="group flex w-full items-center gap-4 rounded-xl border border-ink-200 bg-white p-3 text-start shadow-soft transition-colors hover:border-brand-400 hover:bg-brand-50"
+                    className="group flex w-full items-center gap-4 rounded-xl border border-ink-200 bg-white p-3 text-start shadow-soft transition-colors hover:border-brand-500 hover:bg-brand-50"
                   >
                     <img src={r.img} alt="" className="h-12 w-16 shrink-0 rounded-lg object-cover" />
                     <span className="min-w-0 flex-1">
@@ -172,7 +172,7 @@ function SearchOverlay({ open, onClose }) {
                       <span className="mt-0.5 block truncate font-display text-base text-ink-900">{r.label}</span>
                       <span className="block truncate text-xs text-ink-500">{r.meta}</span>
                     </span>
-                    <ArrowRight className="h-4 w-4 shrink-0 text-ink-300 transition-transform group-hover:translate-x-1 group-hover:text-brand-500" />
+                    <ArrowRight className="h-4 w-4 shrink-0 text-ink-400 transition-transform group-hover:translate-x-1 group-hover:text-brand-500" />
                   </motion.button>
                 ))}
 
@@ -189,7 +189,7 @@ function SearchOverlay({ open, onClose }) {
                         key={c.id}
                         type="button"
                         onClick={() => setQ(c.name)}
-                        className="rounded-lg border border-ink-200 px-3.5 py-2 text-xs font-semibold text-ink-600 transition-colors hover:border-brand-400 hover:text-brand-600"
+                        className="rounded-lg border border-ink-200 px-3.5 py-2 text-xs font-semibold text-ink-600 transition-colors hover:border-brand-500 hover:text-brand-600"
                       >
                         {c.name}
                       </button>
@@ -319,9 +319,9 @@ function BusinessRow({ biz, onNavigate }) {
       {comingSoon ? (
         <span className="h-3.5 w-3.5 shrink-0" />
       ) : external ? (
-        <ExternalLink className="h-3.5 w-3.5 shrink-0 text-ink-300 transition-all group-hover:translate-x-0.5 group-hover:text-brand-500" />
+        <ExternalLink className="h-3.5 w-3.5 shrink-0 text-ink-400 transition-all group-hover:translate-x-0.5 group-hover:text-brand-500" />
       ) : (
-        <ArrowRight className="h-3.5 w-3.5 shrink-0 text-ink-300 transition-all group-hover:translate-x-0.5 group-hover:text-brand-500" />
+        <ArrowRight className="h-3.5 w-3.5 shrink-0 text-ink-400 transition-all group-hover:translate-x-0.5 group-hover:text-brand-500" />
       )}
     </>
   );
@@ -428,7 +428,7 @@ function IconButton({ href, to, label, children, solid, onClick }) {
   const cls = `grid h-10 w-10 place-items-center rounded-full border transition-all duration-300 ${
     solid
       ? 'border-ink-200 text-ink-600 hover:border-brand-500 hover:bg-brand-500 hover:text-white'
-      : 'border-white/25 text-white/85 hover:border-brand-400 hover:bg-brand-500 hover:text-ink-950'
+      : 'border-white/25 text-white/85 hover:border-brand-500 hover:bg-brand-500 hover:text-ink-950'
   }`;
 
   const inner = <Magnetic strength={0.25}>{children}</Magnetic>;
@@ -484,7 +484,7 @@ export function Header() {
               {/* The brand mark ships on a white square canvas, so it sits inside its
                   own chip rather than directly on the header — that keeps it legible
                   whether the bar is transparent-over-hero or the solid ivory state. */}
-              <span className="grid h-10 w-10 shrink-0 place-items-center overflow-hidden rounded-xl bg-white shadow-soft ring-1 ring-black/5">
+              <span className="grid h-10 w-10 shrink-0 place-items-center overflow-hidden rounded-xl bg-white shadow-soft ring-1 ring-ink-950/5">
                 <img src={site.logoMark} alt="" className="h-full w-full object-cover" />
               </span>
               <span className="leading-tight">
@@ -496,7 +496,7 @@ export function Header() {
                   {site.shortName}
                 </span>
                 <span className="block text-[9px] font-bold uppercase tracking-[0.28em] text-brand-500">
-                  Construction
+                  Group
                 </span>
               </span>
             </Link>

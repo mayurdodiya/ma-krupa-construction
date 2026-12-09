@@ -52,7 +52,7 @@ export function WhyUs() {
               const Icon = ICONS[v.icon] ?? ShieldCheck;
               return (
                 <RevealItem key={v.title} className="h-full">
-                  <div className="group relative h-full overflow-hidden rounded-2xl border border-ink-100 bg-white p-6 transition-all duration-400 hover:-translate-y-1.5 hover:border-brand-300 hover:shadow-glow dark:border-ink-800 dark:bg-ink-900 dark:hover:border-brand-700">
+                  <div className="group relative h-full overflow-hidden rounded-2xl border border-ink-100 bg-white p-6 transition-all duration-400 hover:-translate-y-1.5 hover:border-brand-500 hover:shadow-glow dark:border-ink-800 dark:bg-ink-900 dark:hover:border-brand-700">
                     {/* Gold wash that sweeps in from the corner on hover. */}
                     <span
                       aria-hidden="true"

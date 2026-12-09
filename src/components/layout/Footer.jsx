@@ -15,7 +15,7 @@ const QUICK_LINKS = [
   { label: 'Services', to: '/products' },
   { label: 'EMI Calculator', to: '/calculators?tab=emi' },
   { label: 'ROI Calculator', to: '/calculators?tab=roi' },
-  { label: 'RERA Certification', to: '/rera' },
+  // RERA link hidden for now: { label: 'RERA Certification', to: '/rera' },
   { label: 'Book a Meeting', to: '/book-meeting' },
   { label: 'About Us', to: '/about' },
   { label: 'Contact', to: '/contact' },
@@ -25,7 +25,7 @@ export function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="curtain-top relative overflow-hidden border-t border-white/[0.07] bg-ink-900 text-white">
+    <footer className="curtain-top relative -mt-8 overflow-hidden border-t border-white/[0.07] bg-ink-900 text-white">
       {/* Blueprint grid, faint enough to read as texture rather than pattern. */}
       <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-grid-lines bg-[size:56px_56px] opacity-[0.16]" />
       <div aria-hidden="true" className="pointer-events-none absolute -top-40 end-0 h-80 w-80 rounded-full bg-brand-600/20 blur-3xl" />
@@ -39,13 +39,14 @@ export function Footer() {
                 source art ships on a white canvas. The header uses the icon-only
                 mark instead, paired with the site's own typeset name. */}
             <Link to="/" aria-label={`${site.name} home`} className="inline-block">
-              <span className="inline-flex items-center rounded-xl bg-white px-4 py-3 shadow-soft ring-1 ring-black/5">
+              <span className="inline-flex items-center rounded-xl bg-white px-4 py-3 shadow-soft ring-1 ring-ink-950/5">
                 <img src={site.logo} alt={site.name} className="h-14 w-auto sm:h-16" />
               </span>
             </Link>
 
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-white/60">{site.intro}</p>
 
+            {false && (
             <div className="mt-5 inline-flex items-start gap-2.5 rounded-lg border border-brand-500/25 bg-brand-500/10 p-3">
               <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-brand-400" />
               <span className="text-[11px] leading-relaxed text-white/70">
@@ -54,6 +55,7 @@ export function Footer() {
                 {site.reraNumber}
               </span>
             </div>
+            )}
 
             <div className="mt-5 flex gap-2">
               {SOCIAL.map(({ key, Icon, label }) => (

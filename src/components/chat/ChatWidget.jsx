@@ -156,7 +156,7 @@ export function ChatWidget({ open, onClose }) {
           <div className="flex items-center gap-3 border-b border-ink-100 bg-gradient-to-r from-ink-900 to-ink-800 px-4 py-3 dark:border-ink-700">
             <span className="relative grid h-9 w-9 shrink-0 place-items-center rounded-full bg-brand-600 text-white">
               <Sparkles className="h-4 w-4" />
-              <span className="absolute -bottom-0.5 -end-0.5 h-2.5 w-2.5 rounded-full border-2 border-ink-900 bg-emerald-400" />
+              <span className="absolute -bottom-0.5 -end-0.5 h-2.5 w-2.5 rounded-full border-2 border-ink-900 bg-brand-300" />
             </span>
             <div className="min-w-0 flex-1">
               <p className="truncate text-sm font-bold text-white">{chatbot.botName}</p>

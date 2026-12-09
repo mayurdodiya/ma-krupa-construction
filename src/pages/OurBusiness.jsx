@@ -4,21 +4,24 @@ import { Globe, LayoutGrid, Droplets, ArrowRight, ChevronLeft, ChevronRight } fr
 import { site } from '@/lib/site';
 import { usePageMeta } from '@/hooks/usePageMeta';
 import { Reveal, RevealGroup, RevealItem } from '@/components/common/Reveal';
-import { ImportExportSpotlight } from '@/components/home/BusinessShowcase';
 import businesses from '@/data/businesses.json';
 
 const ICONS = { Globe, LayoutGrid, Droplets };
 
-function ProductCard({ product }) {
+function ProductCard({ product, isActive }) {
   const videoRef = useRef(null);
 
   useEffect(() => {
     const video = videoRef.current;
     if (!video || !product.video) return;
 
-    const playPromise = video.play();
-    if (playPromise !== undefined) {
-      playPromise.catch(() => {});
+    if (isActive) {
+      const playPromise = video.play();
+      if (playPromise !== undefined) {
+        playPromise.catch(() => {});
+      }
+    } else {
+      video.pause();
     }
 
     return () => {
@@ -26,14 +29,14 @@ function ProductCard({ product }) {
         video.pause();
       }
     };
-  }, [product.video]);
+  }, [isActive, product.video]);
 
   return (
     <motion.div
       layout
       className={`relative overflow-hidden rounded-2xl border transition-all duration-500 ${
         isActive 
-          ? 'border-brand-400 shadow-glow ring-2 ring-brand-400/20' 
+          ? 'border-brand-500 shadow-glow ring-2 ring-brand-400/20' 
           : 'border-ink-200 dark:border-ink-700'
       }`}
     >
@@ -47,8 +50,7 @@ function ProductCard({ product }) {
             muted
             loop
             playsInline
-            autoPlay
-            preload="auto"
+            preload="metadata"
           />
         ) : (
           <img
@@ -149,7 +151,6 @@ function ProductCarousel({ products }) {
                 muted
                 loop
                 playsInline
-                autoPlay
                 preload="auto"
               />
             ) : (
@@ -200,7 +201,7 @@ function ProductCarousel({ products }) {
               type="button"
               onClick={() => handleDotClick(i)}
               className={`h-2 rounded-full transition-all duration-300 ${
-                i === current ? 'w-8 bg-brand-400' : 'w-2 bg-white/50 hover:bg-white/80'
+                i === current ? 'w-8 bg-brand-500' : 'w-2 bg-white/50 hover:bg-white/80'
               }`}
               aria-label={`Go to product ${i + 1}`}
             />
@@ -302,55 +303,49 @@ export default function OurBusiness() {
               transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
               className="mt-12"
             >
-              {activeBusiness.id === 'import-export' ? (
-                <ImportExportSpotlight business={activeBusiness} />
-              ) : (
-                <>
-                  {/* Business header */}
-                  <div className="grid gap-8 lg:grid-cols-2 lg:items-center">
-                    <Reveal>
-                      <div>
-                        <span className="inline-flex items-center gap-2 rounded-full bg-brand-50 px-4 py-2 text-sm font-bold text-brand-600 dark:bg-brand-950 dark:text-brand-400">
-                          {(() => {
-                            const Icon = ICONS[activeBusiness.icon] ?? Globe;
-                            return <Icon className="h-4 w-4" />;
-                          })()}
-                          {activeBusiness.name}
+              {/* Business header */}
+              <div className="grid gap-8 lg:grid-cols-2 lg:items-center">
+                <Reveal>
+                  <div>
+                    <span className="inline-flex items-center gap-2 rounded-full bg-brand-50 px-4 py-2 text-sm font-bold text-brand-600 dark:bg-brand-950 dark:text-brand-400">
+                      {(() => {
+                        const Icon = ICONS[activeBusiness.icon] ?? Globe;
+                        return <Icon className="h-4 w-4" />;
+                      })()}
+                      {activeBusiness.name}
+                    </span>
+                    <h2 className="mt-4 font-display text-3xl font-extrabold tracking-tight text-ink-900 dark:text-white sm:text-4xl">
+                      {activeBusiness.tagline}
+                    </h2>
+                    <p className="mt-4 text-base leading-relaxed text-ink-600 dark:text-ink-300">
+                      {activeBusiness.description}
+                    </p>
+                    <div className="mt-6 flex items-center gap-4">
+                      <div className="flex items-center gap-2 rounded-full bg-brand-50 px-4 py-2 dark:bg-brand-950">
+                        <span className="font-display text-2xl font-extrabold text-brand-600 dark:text-brand-400">
+                          {activeBusiness.products.length}
                         </span>
-                        <h2 className="mt-4 font-display text-3xl font-extrabold tracking-tight text-ink-900 dark:text-white sm:text-4xl">
-                          {activeBusiness.tagline}
-                        </h2>
-                        <p className="mt-4 text-base leading-relaxed text-ink-600 dark:text-ink-300">
-                          {activeBusiness.description}
-                        </p>
-                        <div className="mt-6 flex items-center gap-4">
-                          <div className="flex items-center gap-2 rounded-full bg-brand-50 px-4 py-2 dark:bg-brand-950">
-                            <span className="font-display text-2xl font-extrabold text-brand-600 dark:text-brand-400">
-                              {activeBusiness.products.length}
-                            </span>
-                            <span className="text-sm font-semibold text-brand-600 dark:text-brand-400">
-                              Products
-                            </span>
-                          </div>
-                        </div>
+                        <span className="text-sm font-semibold text-brand-600 dark:text-brand-400">
+                          Products
+                        </span>
                       </div>
-                    </Reveal>
-
-                    <Reveal delay={0.1}>
-                      <ProductCarousel products={activeBusiness.products} />
-                    </Reveal>
+                    </div>
                   </div>
+                </Reveal>
 
-                  {/* Product grid */}
-                  <RevealGroup className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3" stagger={0.06}>
-                    {activeBusiness.products.map((product) => (
-                      <RevealItem key={product.id} y={20}>
-                        <ProductCard product={product} />
-                      </RevealItem>
-                    ))}
-                  </RevealGroup>
-                </>
-              )}
+                <Reveal delay={0.1}>
+                  <ProductCarousel products={activeBusiness.products} />
+                </Reveal>
+              </div>
+
+              {/* Product grid */}
+              <RevealGroup className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3" stagger={0.06}>
+                {activeBusiness.products.map((product) => (
+                  <RevealItem key={product.id} y={20}>
+                    <ProductCard product={product} />
+                  </RevealItem>
+                ))}
+              </RevealGroup>
             </motion.div>
           </AnimatePresence>
         </div>

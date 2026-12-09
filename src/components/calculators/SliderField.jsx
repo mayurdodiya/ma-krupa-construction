@@ -35,7 +35,7 @@ export function SliderField({
           aria-label={label}
           className="h-1.5 w-full cursor-pointer appearance-none rounded-full bg-ink-200 outline-none dark:bg-ink-700 [&::-webkit-slider-thumb]:h-4 [&::-webkit-slider-thumb]:w-4 [&::-webkit-slider-thumb]:appearance-none [&::-webkit-slider-thumb]:rounded-full [&::-webkit-slider-thumb]:bg-brand-600 [&::-webkit-slider-thumb]:shadow-lift [&::-webkit-slider-thumb]:transition-transform hover:[&::-webkit-slider-thumb]:scale-125 [&::-moz-range-thumb]:h-4 [&::-moz-range-thumb]:w-4 [&::-moz-range-thumb]:rounded-full [&::-moz-range-thumb]:border-0 [&::-moz-range-thumb]:bg-brand-600"
           style={{
-            background: `linear-gradient(to right, #A06C1F 0%, #A06C1F ${pct}%, #D3D7DD ${pct}%)`,
+            background: `linear-gradient(to right, #2878B9 0%, #2878B9 ${pct}%, #EAF3FB ${pct}%)`,
           }}
         />
         <input

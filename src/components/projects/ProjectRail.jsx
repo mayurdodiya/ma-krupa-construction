@@ -77,7 +77,7 @@ export function ProjectRail({ title, subtitle, projects, viewAllTo, index = '01'
               onClick={() => nudge(-1)}
               disabled={atStart}
               aria-label={`Scroll ${title} left`}
-              className="grid h-11 w-11 place-items-center rounded-full border border-white/15 text-white/80 transition-all duration-300 hover:border-brand-400 hover:bg-brand-500 hover:text-ink-950 disabled:pointer-events-none disabled:opacity-25"
+              className="grid h-11 w-11 place-items-center rounded-full border border-white/15 text-white/80 transition-all duration-300 hover:border-brand-500 hover:bg-brand-500 hover:text-ink-950 disabled:pointer-events-none disabled:opacity-25"
             >
               <ArrowLeft className="h-4 w-4" />
             </button>
@@ -86,7 +86,7 @@ export function ProjectRail({ title, subtitle, projects, viewAllTo, index = '01'
               onClick={() => nudge(1)}
               disabled={atEnd}
               aria-label={`Scroll ${title} right`}
-              className="grid h-11 w-11 place-items-center rounded-full border border-white/15 text-white/80 transition-all duration-300 hover:border-brand-400 hover:bg-brand-500 hover:text-ink-950 disabled:pointer-events-none disabled:opacity-25"
+              className="grid h-11 w-11 place-items-center rounded-full border border-white/15 text-white/80 transition-all duration-300 hover:border-brand-500 hover:bg-brand-500 hover:text-ink-950 disabled:pointer-events-none disabled:opacity-25"
             >
               <ArrowRight className="h-4 w-4" />
             </button>

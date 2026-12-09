@@ -101,7 +101,7 @@ export function RoiCalculator() {
       <div className="space-y-6 lg:col-span-7">
         <div className="relative overflow-hidden rounded-2xl bg-ink-950 p-7 text-white">
           <div aria-hidden="true" className="absolute inset-0 bg-grid-lines bg-[size:44px_44px] opacity-[0.15]" />
-          <div aria-hidden="true" className="pointer-events-none absolute -end-16 -top-16 h-56 w-56 rounded-full bg-emerald-500/20 blur-3xl" />
+          <div aria-hidden="true" className="pointer-events-none absolute -end-16 -top-16 h-56 w-56 rounded-full bg-brand-500/20 blur-3xl" />
 
           <div className="relative">
             <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-brand-400">
@@ -115,7 +115,7 @@ export function RoiCalculator() {
               className="mt-1 flex flex-wrap items-baseline gap-3 font-display text-4xl font-extrabold sm:text-5xl"
             >
               {formatINRShort(result.totalReturn)}
-              <span className="inline-flex items-center gap-1 rounded-md bg-emerald-500/15 px-2.5 py-1 text-base text-emerald-400">
+              <span className="inline-flex items-center gap-1 rounded-md bg-brand-500/15 px-2.5 py-1 text-base text-brand-300">
                 <TrendingUp className="h-4 w-4" />
                 +{result.totalReturnPercent.toFixed(1)}%
               </span>
@@ -161,7 +161,7 @@ export function RoiCalculator() {
                     transition={{ duration: 0.6, delay: row.year * 0.03, ease: [0.22, 1, 0.36, 1] }}
                   >
                     <span className="w-full flex-1 bg-gradient-to-t from-brand-700 to-brand-500" />
-                    <span className="w-full bg-emerald-500/70" style={{ height: `${rentShare}%` }} />
+                    <span className="w-full bg-brand-500/70" style={{ height: `${rentShare}%` }} />
                   </motion.div>
 
                   <span className="mt-1.5 text-[9px] font-semibold text-ink-400">{row.year}</span>
@@ -203,7 +203,7 @@ export function RoiCalculator() {
                     <td className="hidden px-4 py-2.5 text-right text-ink-500 sm:table-cell dark:text-ink-400">
                       -{formatINRShort(row.costs)}
                     </td>
-                    <td className="px-4 py-2.5 text-right font-semibold text-emerald-600 dark:text-emerald-400">
+                    <td className="px-4 py-2.5 text-right font-semibold text-brand-600 dark:text-brand-300">
                       {formatINRShort(row.netRent)}
                     </td>
                     <td className="px-4 py-2.5 text-right font-semibold text-ink-800 dark:text-ink-100">

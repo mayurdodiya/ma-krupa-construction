@@ -13,7 +13,7 @@
       "DG backup and lifts"
     ],
     "image": "/images/categories/commercial.jpg",
-    "accent": "#A06C1F"
+    "accent": "#123B66"
   },
   {
     "id": "industrial",
@@ -29,7 +29,7 @@
       "Fire NOC ready"
     ],
     "image": "/images/categories/industrial.jpg",
-    "accent": "#7E541B"
+    "accent": "#2878B9"
   },
   {
     "id": "residential",
@@ -45,7 +45,7 @@
       "Branded fittings throughout"
     ],
     "image": "/images/categories/residential.jpg",
-    "accent": "#BE852B"
+    "accent": "#123B66"
   },
   {
     "id": "farmhouse",
@@ -61,6 +61,6 @@
       "Turnkey villa construction"
     ],
     "image": "/images/categories/farmhouse.jpg",
-    "accent": "#CF9B3E"
+    "accent": "#2878B9"
   }
 ]

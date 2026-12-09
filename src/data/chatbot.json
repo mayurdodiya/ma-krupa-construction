@@ -13,7 +13,7 @@
     {
       "id": "greeting",
       "keywords": ["hi", "hello", "hey", "namaste", "good morning", "good evening", "kem cho"],
-      "response": "Hello and welcome to Maa Krupa Construction. We build commercial, industrial, residential and farmhouse projects across Surat and south Gujarat. What are you looking for today?",
+      "response": "Hello and welcome to Maa Krupa Group. We build commercial, industrial, residential and farmhouse projects across Surat and south Gujarat. What are you looking for today?",
       "chips": ["Residential projects", "Commercial projects", "Industrial projects", "Farmhouse plots"]
     },
     {
@@ -134,7 +134,7 @@
     {
       "id": "company",
       "keywords": ["about", "who are you", "company", "experience", "years", "founder", "history", "trust"],
-      "response": "Maa Krupa Construction was founded in Surat in 2004. In 21 years we have delivered 48 projects covering 32 lakh sq.ft. to more than 3,600 families and businesses, across commercial, industrial, residential and farmhouse verticals, with design and execution kept in house.",
+      "response": "Maa Krupa Group was founded in Surat in 2004. In 21 years we have delivered 48 projects covering 32 lakh sq.ft. to more than 3,600 families and businesses, across commercial, industrial, residential and farmhouse verticals, with design and execution kept in house.",
       "chips": ["Read our story", "See past projects"],
       "action": { "label": "About us", "to": "/about" }
     },

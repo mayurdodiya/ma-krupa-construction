@@ -35,7 +35,7 @@ export function WordmarkReveal() {
     <section
       ref={ref}
       id="wordmark"
-      className="panel-light curtain-top relative overflow-hidden py-24 sm:py-32 lg:py-40"
+      className="panel-light curtain-top relative -mt-10 overflow-hidden py-24 sm:py-32 lg:py-40"
     >
       {/* Faint blueprint grid keeps the ivory from reading as empty. */}
       <div
@@ -43,7 +43,7 @@ export function WordmarkReveal() {
         className="pointer-events-none absolute inset-0 opacity-[0.5]"
         style={{
           backgroundImage:
-            'linear-gradient(to right, rgb(64 56 48 / 0.06) 1px, transparent 1px), linear-gradient(to bottom, rgb(64 56 48 / 0.06) 1px, transparent 1px)',
+            'linear-gradient(to right, rgb(18 59 102 / 0.06) 1px, transparent 1px), linear-gradient(to bottom, rgb(18 59 102 / 0.06) 1px, transparent 1px)',
           backgroundSize: '64px 64px',
           maskImage: 'radial-gradient(80% 60% at 50% 50%, black, transparent)',
         }}

@@ -7,14 +7,13 @@ import testimonials from '@/data/testimonials.json';
 import faqs from '@/data/faqs.json';
 import rera from '@/data/rera.json';
 import about from '@/data/about.json';
-import businesses from '@/data/businesses.json';
 import calculators from '@/data/calculators.json';
 import meeting from '@/data/meeting.json';
 import chatbot from '@/data/chatbot.json';
 
 export {
   site, categories, statuses, projects, products,
-  testimonials, faqs, rera, about, calculators, meeting, chatbot, businesses,
+  testimonials, faqs, rera, about, calculators, meeting, chatbot,
 };
 
 /** Client-supplied render/footage reels shown in the About page Brand Film section. */

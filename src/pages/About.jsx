@@ -17,7 +17,7 @@ const STEP_ICONS = { Search, PenTool, FileSignature, HardHat, ClipboardCheck, Ke
 export default function About() {
   usePageMeta(
     `About Us — ${site.name}`,
-    'Twenty-one years, 48 delivered projects and 32 lakh sq.ft. developed. The story, values and process behind Maa Krupa Construction.',
+    'Twenty-one years, 48 delivered projects and 32 lakh sq.ft. developed. The story, values and process behind Maa Krupa Group.',
   );
 
   return (
@@ -92,7 +92,7 @@ export default function About() {
                 <RevealItem key={t.year}>
                   <div className="group relative flex gap-5 sm:ps-12">
                     <span aria-hidden="true" className="absolute start-[9px] top-6 hidden h-3.5 w-3.5 rounded-full border-2 border-brand-500 bg-white transition-transform duration-300 group-hover:scale-125 sm:block dark:bg-ink-950" />
-                    <div className="flex-1 rounded-2xl border border-ink-100 bg-white p-5 transition-all duration-300 hover:-translate-y-1 hover:border-brand-300 hover:shadow-soft dark:border-ink-800 dark:bg-ink-900 dark:hover:border-brand-700 sm:flex sm:items-start sm:gap-6">
+                    <div className="flex-1 rounded-2xl border border-ink-100 bg-white p-5 transition-all duration-300 hover:-translate-y-1 hover:border-brand-500 hover:shadow-soft dark:border-ink-800 dark:bg-ink-900 dark:hover:border-brand-700 sm:flex sm:items-start sm:gap-6">
                       <span className="font-display text-2xl font-extrabold text-brand-600 dark:text-brand-400 sm:w-20 sm:shrink-0">
                         {t.year}
                       </span>
@@ -121,7 +121,7 @@ export default function About() {
               const Icon = VALUE_ICONS[v.icon] ?? ShieldCheck;
               return (
                 <RevealItem key={v.title} className="h-full">
-                  <div className="group h-full rounded-2xl border border-ink-100 bg-white p-6 transition-all duration-400 hover:-translate-y-1.5 hover:border-brand-300 hover:shadow-glow dark:border-ink-800 dark:bg-ink-900 dark:hover:border-brand-700">
+                  <div className="group h-full rounded-2xl border border-ink-100 bg-white p-6 transition-all duration-400 hover:-translate-y-1.5 hover:border-brand-500 hover:shadow-glow dark:border-ink-800 dark:bg-ink-900 dark:hover:border-brand-700">
                     <span className="grid h-12 w-12 place-items-center rounded-xl bg-brand-50 text-brand-600 transition-all duration-400 group-hover:bg-brand-600 group-hover:text-white dark:bg-brand-950 dark:text-brand-400">
                       <Icon className="h-5 w-5" />
                     </span>
@@ -184,7 +184,7 @@ export default function About() {
           <RevealGroup className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4" stagger={0.08}>
             {about.leadership.map((l) => (
               <RevealItem key={l.name} className="h-full">
-                <div className="group h-full overflow-hidden rounded-2xl border border-ink-100 bg-white p-6 text-center transition-all duration-400 hover:-translate-y-1.5 hover:border-brand-300 hover:shadow-soft dark:border-ink-800 dark:bg-ink-900 dark:hover:border-brand-700">
+                <div className="group h-full overflow-hidden rounded-2xl border border-ink-100 bg-white p-6 text-center transition-all duration-400 hover:-translate-y-1.5 hover:border-brand-500 hover:shadow-soft dark:border-ink-800 dark:bg-ink-900 dark:hover:border-brand-700">
                   <img
                     src={l.avatar}
                     alt=""
