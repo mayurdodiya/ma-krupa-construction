@@ -35,7 +35,7 @@
     "youtube": "https://youtube.com/"
   },
   "businessLinks": {
-    "importExport": "http://localhost:5174/",
+    "importExport": "https://maakrupaexport.netlify.app/",
     "perfume": ""
   },
   "stats": [
