@@ -66,7 +66,7 @@ export default function ProjectDetail() {
   const category = getCategory(project.category);
   const related = relatedProjects(project);
   const images = [project.cover, ...project.gallery];
-  const isLive = project.status === 'ongoing';
+  const isLive = project.status === 'ongoing' && project.progress > 0;
 
   return (
     <>
@@ -126,7 +126,7 @@ export default function ProjectDetail() {
             <div className="mt-8 grid gap-2.5 sm:grid-cols-2 lg:grid-cols-4">
               <FactTile icon={Maximize2} label="Area range" value={project.areaRange} />
               <FactTile icon={CalendarClock} label="Possession" value={project.possession} />
-              <FactTile icon={Building} label="Total units" value={project.totalUnits} />
+              {project.totalUnits > 0 && <FactTile icon={Building} label="Total units" value={project.totalUnits} />}
               <FactTile icon={Layers} label="Land area" value={project.landArea} />
             </div>
           </Reveal>
@@ -237,7 +237,8 @@ export default function ProjectDetail() {
             </Reveal>
 
             {/* Specifications */}
-            <Reveal>
+            {project.specifications.length > 0 && (
+<Reveal>
               <h2 className="h-section !text-2xl">Specifications</h2>
               <p className="mt-2 text-sm muted">
                 This is the schedule that goes into your registered agreement, not a wish list.
@@ -258,9 +259,11 @@ export default function ProjectDetail() {
                 ))}
               </dl>
             </Reveal>
+)}
 
             {/* Amenities */}
-            <Reveal>
+            {project.amenities.length > 0 && (
+<Reveal>
               <h2 className="h-section !text-2xl">Amenities</h2>
               <RevealGroup className="mt-5 grid grid-cols-2 gap-2.5 sm:grid-cols-3 lg:grid-cols-4" stagger={0.04}>
                 {project.amenities.map((a) => (
@@ -273,6 +276,7 @@ export default function ProjectDetail() {
                 ))}
               </RevealGroup>
             </Reveal>
+)}
 
             {/* Location */}
             <Reveal>

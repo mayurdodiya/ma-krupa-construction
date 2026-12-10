@@ -15,7 +15,7 @@ import { getCategory } from '@/lib/site';
 export function ProjectCard({ project, index = 0 }) {
   const reduce = useMotionPreference();
   const category = getCategory(project.category);
-  const isLive = project.status === 'ongoing';
+  const isLive = project.status === 'ongoing' && project.progress > 0;
 
   return (
     <motion.article

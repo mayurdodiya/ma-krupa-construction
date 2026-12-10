@@ -1860,5 +1860,117 @@
       "/images/projects/krupa-shyam-palace/18.jpg",
       "/images/projects/krupa-shyam-palace/19.jpg"
     ]
+  },
+  {
+    "id": "krupa-ocean-valley",
+    "name": "Maa Krupa Ocean Valley",
+    "category": "residential",
+    "status": "ongoing",
+    "featured": false,
+    "tagline": "Modern bungalows with rooftop terraces and garden",
+    "description": "Maa Krupa Ocean Valley is a residential villa project by Maa Krupa Group in Surat. Contact us for plans, availability and pricing.",
+    "location": "Surat",
+    "address": "Surat",
+    "reraNumber": "Registration details available on request",
+    "launchDate": "2024-01-01",
+    "possession": "On request",
+    "progress": 0,
+    "priceFrom": 0,
+    "priceLabel": "Price on request",
+    "areaRange": "On request",
+    "configurations": [
+      "Villa"
+    ],
+    "totalUnits": 0,
+    "landArea": "On request",
+    "storeys": 2,
+    "expectedRentPerSqftMonth": 0,
+    "appreciationRate": 0,
+    "highlights": [],
+    "amenities": [],
+    "specifications": [],
+    "nearby": [],
+    "cover": "/images/projects/krupa-ocean-valley/cover.jpg",
+    "gallery": [
+      "/images/projects/krupa-ocean-valley/1.png",
+      "/images/projects/krupa-ocean-valley/2.png",
+      "/images/projects/krupa-ocean-valley/3.png",
+      "/images/projects/krupa-ocean-valley/cover.jpg",
+      "/images/projects/krupa-ocean-valley/4.jpg"
+    ]
+  },
+  {
+    "id": "krupa-royal-villa-daman",
+    "name": "Maa Krupa Royal Villa Daman",
+    "category": "residential",
+    "status": "ongoing",
+    "featured": false,
+    "tagline": "Royal villas in Daman",
+    "description": "Maa Krupa Royal Villa Daman is a residential villa project by Maa Krupa Group in Daman. Contact us for plans, availability and pricing.",
+    "location": "Daman",
+    "address": "Daman",
+    "reraNumber": "Registration details available on request",
+    "launchDate": "2024-01-01",
+    "possession": "On request",
+    "progress": 0,
+    "priceFrom": 0,
+    "priceLabel": "Price on request",
+    "areaRange": "On request",
+    "configurations": [
+      "Villa"
+    ],
+    "totalUnits": 0,
+    "landArea": "On request",
+    "storeys": 2,
+    "expectedRentPerSqftMonth": 0,
+    "appreciationRate": 0,
+    "highlights": [],
+    "amenities": [],
+    "specifications": [],
+    "nearby": [],
+    "cover": "/images/projects/krupa-royal-villa-daman/cover.png",
+    "gallery": [
+      "/images/projects/krupa-royal-villa-daman/1.jpg",
+      "/images/projects/krupa-royal-villa-daman/2.jpg",
+      "/images/projects/krupa-royal-villa-daman/cover.png"
+    ]
+  },
+  {
+    "id": "krupa-sai-villa-silvassa",
+    "name": "Maa Krupa Sai Villa Silvassa",
+    "category": "residential",
+    "status": "ongoing",
+    "featured": false,
+    "tagline": "Three-storey villas with a grand entrance",
+    "description": "Maa Krupa Sai Villa Silvassa is a residential villa project by Maa Krupa Group in Silvassa. Contact us for plans, availability and pricing.",
+    "location": "Silvassa",
+    "address": "Silvassa",
+    "reraNumber": "Registration details available on request",
+    "launchDate": "2024-01-01",
+    "possession": "On request",
+    "progress": 0,
+    "priceFrom": 0,
+    "priceLabel": "Price on request",
+    "areaRange": "On request",
+    "configurations": [
+      "Villa"
+    ],
+    "totalUnits": 0,
+    "landArea": "On request",
+    "storeys": 2,
+    "expectedRentPerSqftMonth": 0,
+    "appreciationRate": 0,
+    "highlights": [],
+    "amenities": [],
+    "specifications": [],
+    "nearby": [],
+    "cover": "/images/projects/krupa-sai-villa-silvassa/cover.png",
+    "gallery": [
+      "/images/projects/krupa-sai-villa-silvassa/1.png",
+      "/images/projects/krupa-sai-villa-silvassa/cover.png",
+      "/images/projects/krupa-sai-villa-silvassa/2.jpg",
+      "/images/projects/krupa-sai-villa-silvassa/3.jpg",
+      "/images/projects/krupa-sai-villa-silvassa/4.jpg"
+    ]
   }
 ]
