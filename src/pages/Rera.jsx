@@ -145,15 +145,15 @@ export default function Rera() {
         </div>
       </section>
 
-      <section className="relative overflow-hidden bg-ink-950 py-14 text-white sm:py-16">
-        <div aria-hidden="true" className="absolute inset-0 bg-grid-lines bg-[size:48px_48px] opacity-[0.14]" />
+      <section className="relative overflow-hidden bg-ink-100 py-14 text-ink-900 sm:py-16">
+        <div aria-hidden="true" className="absolute inset-0 bg-grid-lines bg-[size:48px_48px] opacity-[0.5]" />
         <div className="container-x relative text-center">
           <Reveal>
-            <Check className="mx-auto h-10 w-10 text-brand-400" />
+            <Check className="mx-auto h-10 w-10 text-brand-500" />
             <h2 className="mx-auto mt-5 max-w-2xl font-display text-2xl font-extrabold text-balance sm:text-3xl">
               Verified us? Now come and see the concrete
             </h2>
-            <p className="mx-auto mt-3 max-w-lg text-sm leading-relaxed text-white/55">
+            <p className="mx-auto mt-3 max-w-lg text-sm leading-relaxed text-ink-600">
               Paperwork tells you a builder is legitimate. A site visit tells you whether they are
               any good. Book one and judge for yourself.
             </p>
@@ -162,7 +162,7 @@ export default function Rera() {
                 Book a site visit
                 <ArrowRight className="h-4 w-4" />
               </Link>
-              <Link to="/projects" className="btn border border-white/25 text-white hover:bg-white/10">
+              <Link to="/projects" className="btn-outline">
                 See the projects
               </Link>
             </div>

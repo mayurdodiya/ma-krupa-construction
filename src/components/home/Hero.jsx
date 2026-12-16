@@ -1,10 +1,9 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { Link } from 'react-router-dom';
 import { AnimatePresence, motion, useScroll, useSpring, useTransform } from 'framer-motion';
 import { useMotionPreference } from '@/hooks/useMotionPreference';
-import { ArrowRight, ChevronLeft, ChevronRight, PlayCircle } from 'lucide-react';
-import { site, categories } from '@/lib/site';
-import { Magnetic, WordReveal } from '@/components/common/Reveal';
+import { ChevronLeft, ChevronRight } from 'lucide-react';
+import { site } from '@/lib/site';
+import { WordReveal } from '@/components/common/Reveal';
 import { Counter } from '@/components/common/Counter';
 
 const SLIDE_MS = 5500;
@@ -192,66 +191,7 @@ export function Hero() {
             </span>
           </h1>
 
-          <motion.p
-            className="mt-7 max-w-xl text-[15px] leading-[1.9] text-white/85 sm:text-base"
-            initial={reduce ? false : { opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.9 }}
-            style={{ textShadow: '0 1px 8px rgba(18, 59, 102,0.2)' }}
-          >
-            {site.intro}
-          </motion.p>
-
-          <motion.div
-            className="mt-10 flex flex-wrap items-center gap-4"
-            initial={reduce ? false : { opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 1.05 }}
-          >
-            <Magnetic>
-              <a href="#story" className="btn-outline-invert group !px-6 !py-3 hover:shadow-[0_0_25px_rgba(40,120,185,0.2)]">
-                <span className="grid h-9 w-9 place-items-center rounded-full bg-brand-500 text-white transition-all duration-500 group-hover:scale-110 group-hover:bg-brand-500">
-                  <PlayCircle className="h-5 w-5" />
-                </span>
-                Watch Our Story
-              </a>
-            </Magnetic>
-
-            <Magnetic>
-              <Link to="/projects" className="btn-primary group hover:shadow-[0_0_25px_rgba(40,120,185,0.3)]">
-                Explore Projects
-                <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1.5" />
-              </Link>
-            </Magnetic>
-          </motion.div>
-
-          {/* Four-segment quick jump — the client's home-page requirement. */}
-          <motion.div
-            className="mt-12 grid max-w-2xl grid-cols-2 gap-2.5 sm:grid-cols-4"
-            initial="hidden"
-            animate="show"
-            variants={{ hidden: {}, show: { transition: { staggerChildren: 0.08, delayChildren: 1.2 } } }}
-          >
-            {categories.map((c) => (
-              <motion.div
-                key={c.id}
-                variants={{
-                  hidden: reduce ? {} : { opacity: 0, y: 18 },
-                  show: { opacity: 1, y: 0, transition: { duration: 0.6, ease: [0.22, 1, 0.36, 1] } },
-                }}
-              >
-                <Link
-                  to={`/projects?category=${c.id}`}
-                  className="group relative flex h-full items-center justify-between gap-2 overflow-hidden rounded-xl border border-white/20 bg-white/[0.08] px-4 py-3.5 backdrop-blur-md transition-all duration-500 hover:border-sky-300/80 hover:bg-white/[0.15] hover:shadow-[0_0_20px_rgba(40,120,185,0.15)]"
-                >
-                  <span className="text-[13px] font-semibold text-white/95 transition-colors group-hover:text-white">
-                    {c.name}
-                  </span>
-                  <ArrowRight className="h-3.5 w-3.5 shrink-0 text-sky-300 transition-transform duration-300 group-hover:translate-x-1 group-hover:text-sky-200" />
-                </Link>
-              </motion.div>
-            ))}
-          </motion.div>
+          {/* Intro paragraph, CTA buttons and segment quick-links hidden for now. */}
         </div>
 
         {/* Stat rail */}

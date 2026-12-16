@@ -136,13 +136,12 @@ export function BrandFilm() {
   if (!reels.length) return null;
 
   return (
-    <section className="relative overflow-hidden bg-ink-950 py-14 sm:py-16">
-      <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-grid-lines bg-[size:56px_56px] opacity-[0.12]" />
+    <section className="relative overflow-hidden bg-white py-14 sm:py-16">
+      <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-grid-lines bg-[size:56px_56px] opacity-[0.5]" />
       <div aria-hidden="true" className="pointer-events-none absolute -end-32 top-1/3 h-96 w-96 rounded-full bg-brand-600/10 blur-3xl" />
 
       <div className="container-x relative">
         <SectionHeading
-          light
           eyebrow="Brand Film"
           title="Real renders, real footage"
           subtitle="Straight from our own design and marketing team — no stock photography here."

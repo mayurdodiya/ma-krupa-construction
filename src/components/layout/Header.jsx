@@ -454,8 +454,8 @@ export function Header() {
 
   // Transparent over the landing hero, ivory everywhere else — the bar only
   // "arrives" once there is content behind it that needs separating.
-  const overlayRoute = pathname === '/';
-  const solid = scrolled || !overlayRoute || mobileOpen;
+  // Header is always the solid light bar (no transparent-over-hero state).
+  const solid = true;
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 40);

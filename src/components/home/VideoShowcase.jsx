@@ -20,6 +20,9 @@ import { Reveal } from '@/components/common/Reveal';
  * degrades to the poster image with a "coming soon" note instead of a
  * broken player.
  */
+// The company presentation film (site.json -> featuredVideos).
+const presentationVideo = site.featuredVideos?.find((v) => v.id === 'presentation')?.video;
+
 export function VideoShowcase() {
   const reduce = useMotionPreference();
   const ref = useRef(null);
@@ -29,7 +32,7 @@ export function VideoShowcase() {
   const inView = useInView(ref, { amount: 0.4, once: false });
 
   useEffect(() => {
-    const src = site.hero?.video;
+    const src = presentationVideo;
     if (!src) return undefined;
     let alive = true;
     fetch(src, { method: 'HEAD' })
@@ -57,21 +60,21 @@ export function VideoShowcase() {
   const scale = useTransform(scrollYProgress, [0, 0.5, 1], [0.94, 1, 0.97]);
 
   return (
-    <section id="story" ref={ref} className="panel-dark curtain-top relative -mt-8 overflow-hidden py-24 sm:py-32">
-      <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-grid-lines bg-[size:56px_56px] opacity-[0.14]" />
-      <div aria-hidden="true" className="pointer-events-none absolute -top-32 start-1/4 h-96 w-96 rounded-full bg-brand-500/20 blur-[100px]" />
-      <div aria-hidden="true" className="pointer-events-none absolute -bottom-32 end-1/4 h-96 w-96 rounded-full bg-sky-400/15 blur-[100px]" />
+    <section id="story" ref={ref} className="relative overflow-hidden bg-white py-24 text-ink-900 sm:py-32">
+      <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-grid-lines bg-[size:56px_56px] opacity-[0.5]" />
+      <div aria-hidden="true" className="pointer-events-none absolute -top-32 start-1/4 h-96 w-96 rounded-full bg-brand-500/10 blur-[100px]" />
+      <div aria-hidden="true" className="pointer-events-none absolute -bottom-32 end-1/4 h-96 w-96 rounded-full bg-sky-400/10 blur-[100px]" />
 
       <div className="container-x relative">
         <Reveal className="mx-auto max-w-2xl text-center">
-          <p className="eyebrow justify-center !text-sky-300">
-            <span className="h-px w-8 bg-sky-300" />
+          <p className="eyebrow justify-center">
+            <span className="h-px w-8 bg-brand-500" />
             Our Story
           </p>
-          <h2 className="mt-4 h-section !text-white text-balance">
-            A Walkthrough of How We <span className="italic text-sky-300">Build</span>
+          <h2 className="mt-4 h-section text-balance">
+            A Walkthrough of How We <span className="italic text-brand-500">Build</span>
           </h2>
-          <p className="mt-5 text-[15px] leading-[1.85] text-white/65 sm:text-base">
+          <p className="mt-5 text-[15px] leading-[1.85] text-ink-600 sm:text-base">
             From foundation to handover — a look inside the sites, the process and the people behind
             every {site.shortName} address.
           </p>
@@ -82,13 +85,13 @@ export function VideoShowcase() {
             className="preserve-3d relative mx-auto max-w-6xl"
             style={reduce ? undefined : { rotateX, scale, transformOrigin: 'center bottom' }}
           >
-            <div className="group relative aspect-video w-full overflow-hidden rounded-2xl border border-white/15 bg-ink-950 shadow-glow ring-1 ring-white/5">
+            <div className="group relative aspect-video w-full overflow-hidden rounded-2xl border border-ink-200 bg-ink-950 shadow-glow">
               {videoExists ? (
                 <>
                   <video
                     ref={videoRef}
                     className="h-full w-full object-cover"
-                    src={site.hero.video}
+                    src={presentationVideo}
                     poster={site.hero.poster}
                     muted={muted}
                     loop
@@ -141,12 +144,12 @@ export function VideoShowcase() {
             {/* 3D depth accents — thin offset panels behind the frame. */}
             <div
               aria-hidden="true"
-              className="absolute -inset-3 -z-10 rounded-2xl border border-white/10 opacity-60"
+              className="absolute -inset-3 -z-10 rounded-2xl border border-ink-200 opacity-60"
               style={{ transform: 'translateZ(-40px)' }}
             />
             <div
               aria-hidden="true"
-              className="absolute -inset-6 -z-20 rounded-2xl border border-white/5 opacity-40"
+              className="absolute -inset-6 -z-20 rounded-2xl border border-ink-200 opacity-40"
               style={{ transform: 'translateZ(-80px)' }}
             />
           </motion.div>

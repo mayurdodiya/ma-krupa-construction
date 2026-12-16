@@ -136,11 +136,10 @@ export default function About() {
       </section>
 
       {/* Process */}
-      <section className="relative overflow-hidden bg-ink-950 py-14 text-white sm:py-16">
-        <div aria-hidden="true" className="absolute inset-0 bg-grid-lines bg-[size:56px_56px] opacity-[0.14]" />
+      <section className="relative overflow-hidden bg-ink-100 py-14 text-ink-900 sm:py-16">
+        <div aria-hidden="true" className="absolute inset-0 bg-grid-lines bg-[size:56px_56px] opacity-[0.5]" />
         <div className="container-x relative">
           <SectionHeading
-            light
             eyebrow="How We Work"
             title="Six steps from first enquiry to handover"
             subtitle="No stage is a black box. You know what happens next, who owns it and what it costs, before it starts."
@@ -153,15 +152,15 @@ export default function About() {
                 <RevealItem key={s.step}>
                   <div className="group">
                     <div className="flex items-center gap-4">
-                      <span className="grid h-14 w-14 shrink-0 place-items-center rounded-2xl border border-white/12 bg-ink-900 text-brand-400 transition-all duration-400 group-hover:-translate-y-1 group-hover:border-brand-500 group-hover:bg-brand-600 group-hover:text-white">
+                      <span className="grid h-14 w-14 shrink-0 place-items-center rounded-2xl border border-ink-200 bg-white text-brand-500 transition-all duration-400 group-hover:-translate-y-1 group-hover:border-brand-500 group-hover:bg-brand-600 group-hover:text-white">
                         <Icon className="h-6 w-6" />
                       </span>
-                      <span className="font-display text-5xl font-extrabold leading-none text-white/[0.07] transition-colors duration-400 group-hover:text-brand-500/25">
+                      <span className="font-display text-5xl font-extrabold leading-none text-ink-300 transition-colors duration-400 group-hover:text-brand-500/25">
                         {s.step}
                       </span>
                     </div>
                     <h3 className="mt-4 font-display text-lg font-extrabold">{s.title}</h3>
-                    <p className="mt-2 text-sm leading-relaxed text-white/55">{s.text}</p>
+                    <p className="mt-2 text-sm leading-relaxed text-ink-600">{s.text}</p>
                   </div>
                 </RevealItem>
               );

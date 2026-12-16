@@ -27,7 +27,7 @@ export function ProjectCard({ project, index = 0 }) {
     >
       <Link
         to={`/projects/${project.id}`}
-        className="flex h-full flex-col overflow-hidden rounded-[1.15rem] border border-white/10 bg-ink-900/60 transition-all duration-[600ms] ease-[var(--ease-lux)] hover:-translate-y-1.5 hover:border-brand-500/45 hover:shadow-glow"
+        className="flex h-full flex-col overflow-hidden rounded-[1.15rem] border border-ink-200 bg-white shadow-soft transition-all duration-[600ms] ease-[var(--ease-lux)] hover:-translate-y-1.5 hover:border-brand-500/45 hover:shadow-glow"
       >
         <div className="relative aspect-[4/3] overflow-hidden">
           <img
@@ -68,26 +68,26 @@ export function ProjectCard({ project, index = 0 }) {
         </div>
 
         <div className="flex flex-1 flex-col p-5">
-          <h3 className="font-display text-[1.35rem] leading-snug text-white transition-colors duration-300 group-hover:text-brand-200">
+          <h3 className="font-display text-[1.35rem] leading-snug text-ink-900 transition-colors duration-300 group-hover:text-brand-500">
             {project.name}
           </h3>
 
-          <p className="mt-2 flex items-center gap-1.5 text-[13px] text-ink-300/70">
-            <MapPin className="h-3.5 w-3.5 shrink-0 text-brand-400" />
+          <p className="mt-2 flex items-center gap-1.5 text-[13px] text-ink-600">
+            <MapPin className="h-3.5 w-3.5 shrink-0 text-brand-500" />
             <span className="truncate">{project.location}</span>
           </p>
 
-          <p className="mt-3 line-clamp-2 text-[13px] leading-relaxed text-ink-300/60">{project.tagline}</p>
+          <p className="mt-3 line-clamp-2 text-[13px] leading-relaxed text-ink-600">{project.tagline}</p>
 
-          <div className="mt-auto flex items-end justify-between gap-3 border-t border-white/10 pt-4">
+          <div className="mt-auto flex items-end justify-between gap-3 border-t border-ink-200 pt-4">
             <div className="min-w-0">
-              <p className="text-[9px] font-bold uppercase tracking-[0.18em] text-ink-400">
+              <p className="text-[9px] font-bold uppercase tracking-[0.18em] text-ink-500">
                 {project.areaRange}
               </p>
-              <p className="mt-1 truncate font-display text-[15px] text-brand-300">{project.priceLabel}</p>
+              <p className="mt-1 truncate font-display text-[15px] text-brand-500">{project.priceLabel}</p>
             </div>
 
-            <span className="inline-flex shrink-0 items-center gap-1.5 text-[11px] font-bold uppercase tracking-[0.14em] text-white/70 transition-colors duration-300 group-hover:text-brand-300">
+            <span className="inline-flex shrink-0 items-center gap-1.5 text-[11px] font-bold uppercase tracking-[0.14em] text-ink-700 transition-colors duration-300 group-hover:text-brand-500">
               Explore
               <ArrowUpRight className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
             </span>

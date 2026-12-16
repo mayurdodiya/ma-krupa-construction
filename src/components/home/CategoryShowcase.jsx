@@ -21,25 +21,25 @@ export function CategoryShowcase() {
   const [active, setActive] = useState(null);
 
   return (
-    <section id="segments" className="panel-dark curtain-top relative -mt-8 overflow-hidden py-24 sm:py-28">
+    <section id="segments" className="relative overflow-hidden bg-ink-100 py-24 text-ink-900 sm:py-28">
       <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gold-line opacity-40" />
 
       <div className="container-x relative">
         <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
           <Reveal className="max-w-xl">
-            <p className="eyebrow !text-sky-300">
-              <span className="h-px w-10 bg-sky-300" />
+            <p className="eyebrow">
+              <span className="h-px w-10 bg-brand-500" />
               What We Build
             </p>
             <h2 className="mt-6 h-section">
               Four segments,
               <br />
-              <span className="italic text-sky-300">one standard.</span>
+              <span className="italic text-brand-500">one standard.</span>
             </h2>
           </Reveal>
 
           <Reveal delay={0.12}>
-            <p className="max-w-sm text-sm leading-relaxed text-white/60">
+            <p className="max-w-sm text-sm leading-relaxed text-ink-600">
               From Ring Road showrooms to gated farm estates — the same engineering discipline,
               documentation and handover promise applies to every square foot.
             </p>

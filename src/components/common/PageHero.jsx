@@ -14,30 +14,30 @@ export function PageHero({ eyebrow, title, subtitle, breadcrumbs = [], image, ch
   const plate = image ?? site.hero?.slides?.[1];
 
   return (
-    <section className="relative overflow-hidden bg-ink-950 pt-[70px] text-white">
+    <section className="relative overflow-hidden bg-ink-100 pt-[70px] text-ink-900">
       {plate && (
         <div aria-hidden="true" className="absolute inset-0">
           <img src={plate} alt="" className="h-full w-full object-cover" />
-          <div className="absolute inset-0 bg-ink-950/85" />
-          <div className="absolute inset-0 bg-gradient-to-r from-ink-950 via-ink-950/80 to-ink-950/55" />
-          <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-ink-950 to-transparent" />
+          <div className="absolute inset-0 bg-white/85" />
+          <div className="absolute inset-0 bg-gradient-to-r from-white via-white/80 to-white/55" />
+          <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-ink-100 to-transparent" />
         </div>
       )}
-      <div aria-hidden="true" className="absolute inset-0 bg-grid-lines bg-[size:56px_56px] opacity-[0.1]" />
-      <div aria-hidden="true" className="pointer-events-none absolute -end-24 -top-16 h-72 w-72 rounded-full bg-brand-600/15 blur-3xl" />
+      <div aria-hidden="true" className="absolute inset-0 bg-grid-lines bg-[size:56px_56px] opacity-[0.5]" />
+      <div aria-hidden="true" className="pointer-events-none absolute -end-24 -top-16 h-72 w-72 rounded-full bg-brand-500/10 blur-3xl" />
 
       <div className="container-x relative pb-10 pt-14 sm:pb-12 sm:pt-20 lg:pb-14 lg:pt-24">
         {breadcrumbs.length > 0 && (
           <Reveal y={12}>
-            <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-1 text-[11px] uppercase tracking-[0.1em] text-white/40">
-              <Link to="/" className="transition-colors hover:text-brand-300">Home</Link>
+            <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-1 text-[11px] uppercase tracking-[0.1em] text-ink-500">
+              <Link to="/" className="transition-colors hover:text-brand-500">Home</Link>
               {breadcrumbs.map((b) => (
                 <span key={b.label} className="flex items-center gap-1">
                   <ChevronRight className="h-3 w-3" />
                   {b.to ? (
-                    <Link to={b.to} className="transition-colors hover:text-brand-300">{b.label}</Link>
+                    <Link to={b.to} className="transition-colors hover:text-brand-500">{b.label}</Link>
                   ) : (
-                    <span className="text-white/70">{b.label}</span>
+                    <span className="text-ink-700">{b.label}</span>
                   )}
                 </span>
               ))}
@@ -47,8 +47,8 @@ export function PageHero({ eyebrow, title, subtitle, breadcrumbs = [], image, ch
 
         <Reveal delay={0.05}>
           {eyebrow && (
-            <span className="eyebrow mt-6 !text-sky-300">
-              <span className="h-px w-10 bg-sky-300" />
+            <span className="eyebrow mt-6">
+              <span className="h-px w-10 bg-brand-500" />
               {eyebrow}
             </span>
           )}
@@ -60,7 +60,7 @@ export function PageHero({ eyebrow, title, subtitle, breadcrumbs = [], image, ch
 
         {subtitle && (
           <Reveal delay={0.18}>
-            <p className="mt-5 max-w-2xl text-[15px] leading-[1.9] text-white/60 text-pretty">{subtitle}</p>
+            <p className="mt-5 max-w-2xl text-[15px] leading-[1.9] text-ink-600 text-pretty">{subtitle}</p>
           </Reveal>
         )}
 

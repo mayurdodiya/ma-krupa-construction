@@ -4,9 +4,6 @@ import { WordmarkReveal } from '@/components/home/WordmarkReveal';
 import { CategoryShowcase } from '@/components/home/CategoryShowcase';
 import { MarqueeStrip } from '@/components/home/MarqueeStrip';
 import { ProjectShowcase } from '@/components/home/ProjectShowcase';
-import { FeaturedVideos } from '@/components/home/FeaturedVideos';
-import { Tower3D } from '@/components/home/Tower3D';
-import { LegacyBanner } from '@/components/home/LegacyBanner';
 import { WhyUs } from '@/components/home/WhyUs';
 import { CalculatorTeaser } from '@/components/home/CalculatorTeaser';
 import { ReraStrip } from '@/components/home/ReraStrip';
@@ -37,13 +34,12 @@ export default function Home() {
     <>
       <Hero />
       <VideoShowcase />
-      <Tower3D />
-      <FeaturedVideos />
+      {/* Tower3D ("The Build Process") hidden for now: <Tower3D /> */}
       <WordmarkReveal />
       <CategoryShowcase />
       <MarqueeStrip />
       <ProjectShowcase />
-      <LegacyBanner />
+      {/* LegacyBanner ("Where Engineering Meets Legacy") hidden for now: <LegacyBanner /> */}
       <WhyUs />
       <CalculatorTeaser />
       {/* RERA strip hidden for now: <ReraStrip /> */}

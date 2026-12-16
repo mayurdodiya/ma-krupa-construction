@@ -66,8 +66,8 @@ export function ProjectRail({ title, subtitle, projects, viewAllTo, index = '01'
           <div className="flex items-start gap-4">
             <span className="sec-index mt-2.5">{index}</span>
             <div>
-              <h3 className="font-display text-[1.75rem] leading-tight text-white sm:text-[2.1rem]">{title}</h3>
-              {subtitle && <p className="mt-2 max-w-md text-sm leading-relaxed text-ink-300/65">{subtitle}</p>}
+              <h3 className="font-display text-[1.75rem] leading-tight text-ink-900 sm:text-[2.1rem]">{title}</h3>
+              {subtitle && <p className="mt-2 max-w-md text-sm leading-relaxed text-ink-600">{subtitle}</p>}
             </div>
           </div>
 
@@ -77,7 +77,7 @@ export function ProjectRail({ title, subtitle, projects, viewAllTo, index = '01'
               onClick={() => nudge(-1)}
               disabled={atStart}
               aria-label={`Scroll ${title} left`}
-              className="grid h-11 w-11 place-items-center rounded-full border border-white/15 text-white/80 transition-all duration-300 hover:border-brand-500 hover:bg-brand-500 hover:text-ink-950 disabled:pointer-events-none disabled:opacity-25"
+              className="grid h-11 w-11 place-items-center rounded-full border border-ink-300 text-ink-700 transition-all duration-300 hover:border-brand-500 hover:bg-brand-500 hover:text-white disabled:pointer-events-none disabled:opacity-25"
             >
               <ArrowLeft className="h-4 w-4" />
             </button>
@@ -86,7 +86,7 @@ export function ProjectRail({ title, subtitle, projects, viewAllTo, index = '01'
               onClick={() => nudge(1)}
               disabled={atEnd}
               aria-label={`Scroll ${title} right`}
-              className="grid h-11 w-11 place-items-center rounded-full border border-white/15 text-white/80 transition-all duration-300 hover:border-brand-500 hover:bg-brand-500 hover:text-ink-950 disabled:pointer-events-none disabled:opacity-25"
+              className="grid h-11 w-11 place-items-center rounded-full border border-ink-300 text-ink-700 transition-all duration-300 hover:border-brand-500 hover:bg-brand-500 hover:text-white disabled:pointer-events-none disabled:opacity-25"
             >
               <ArrowRight className="h-4 w-4" />
             </button>
@@ -115,7 +115,7 @@ export function ProjectRail({ title, subtitle, projects, viewAllTo, index = '01'
       </div>
 
       <div className="container-x mt-7 flex items-center gap-6">
-        <div className="h-[2px] flex-1 overflow-hidden rounded-full bg-white/10">
+        <div className="h-[2px] flex-1 overflow-hidden rounded-full bg-ink-200">
           <div
             className="h-full rounded-full bg-gradient-to-r from-brand-500 to-brand-300 transition-[width] duration-200 ease-out"
             style={{ width: `${Math.max(progress * 100, 8)}%` }}
@@ -125,7 +125,7 @@ export function ProjectRail({ title, subtitle, projects, viewAllTo, index = '01'
         {viewAllTo && (
           <Link
             to={viewAllTo}
-            className="group inline-flex shrink-0 items-center gap-2 text-[11px] font-bold uppercase tracking-[0.16em] text-white/70 transition-colors hover:text-brand-300"
+            className="group inline-flex shrink-0 items-center gap-2 text-[11px] font-bold uppercase tracking-[0.16em] text-ink-700 transition-colors hover:text-brand-500"
           >
             View All
             <ArrowRight className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-1" />
