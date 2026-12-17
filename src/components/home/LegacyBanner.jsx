@@ -1,6 +1,6 @@
 import { useRef } from 'react';
 import { Link } from 'react-router-dom';
-import { motion, useScroll, useSpring, useTransform } from 'framer-motion';
+import { motion, useScroll, useTransform } from 'framer-motion';
 import { useMotionPreference } from '@/hooks/useMotionPreference';
 import { ArrowRight } from 'lucide-react';
 import { site, about } from '@/lib/site';
@@ -19,8 +19,7 @@ export function LegacyBanner() {
   const reduce = useMotionPreference();
 
   const { scrollYProgress } = useScroll({ target: ref, offset: ['start end', 'end start'] });
-  const rawY = useTransform(scrollYProgress, [0, 1], ['-12%', '12%']);
-  const y = useSpring(rawY, { stiffness: 80, damping: 26, mass: 0.7 });
+  const y = useTransform(scrollYProgress, [0, 1], ['-12%', '12%']);
 
   const image = about.images?.site ?? site.hero?.slides?.[1];
 

@@ -214,7 +214,7 @@ export default function ProjectDetail() {
                       muted
                       loop
                       playsInline
-                      preload="auto"
+                      preload="metadata"
                     />
                   </div>
                 </div>

@@ -14,26 +14,29 @@ import { Reveal } from '@/components/common/Reveal';
  */
 export function ProjectRail({ title, subtitle, projects, viewAllTo, index = '01' }) {
   const railRef = useRef(null);
-  const [progress, setProgress] = useState(0);
+  const barRef = useRef(null);
+  const frame = useRef(0);
   const [atStart, setAtStart] = useState(true);
   const [atEnd, setAtEnd] = useState(false);
 
-  const measure = useCallback(() => {
+  const run = useCallback(() => {
+    frame.current = 0;
     const el = railRef.current;
     if (!el) return;
     const max = el.scrollWidth - el.clientWidth;
     // A rail that fits entirely shows a full bar and disabled arrows.
-    if (max <= 1) {
-      setProgress(1);
-      setAtStart(true);
-      setAtEnd(true);
-      return;
-    }
-    const p = el.scrollLeft / max;
-    setProgress(p);
-    setAtStart(el.scrollLeft <= 2);
-    setAtEnd(el.scrollLeft >= max - 2);
+    const p = max <= 1 ? 1 : el.scrollLeft / max;
+    // Bar moves on the GPU through a ref: scrolling never re-renders the rail.
+    if (barRef.current) barRef.current.style.transform = `scaleX(${Math.max(p, 0.08)})`;
+    // These only change at the ends, so React skips the re-render otherwise.
+    setAtStart(max <= 1 || el.scrollLeft <= 2);
+    setAtEnd(max <= 1 || el.scrollLeft >= max - 2);
   }, []);
+
+  // At most one measurement per animation frame.
+  const measure = useCallback(() => {
+    if (!frame.current) frame.current = requestAnimationFrame(run);
+  }, [run]);
 
   useEffect(() => {
     const el = railRef.current;
@@ -42,6 +45,7 @@ export function ProjectRail({ title, subtitle, projects, viewAllTo, index = '01'
     el.addEventListener('scroll', measure, { passive: true });
     window.addEventListener('resize', measure);
     return () => {
+      cancelAnimationFrame(frame.current);
       el.removeEventListener('scroll', measure);
       window.removeEventListener('resize', measure);
     };
@@ -101,14 +105,14 @@ export function ProjectRail({ title, subtitle, projects, viewAllTo, index = '01'
       <div className="container-x">
         <div
           ref={railRef}
-          className="no-scrollbar -me-5 mt-8 flex snap-x snap-mandatory gap-5 overflow-x-auto scroll-smooth pb-2 pe-5 sm:-me-7 sm:pe-7 lg:-me-10 lg:pe-10"
+          className="no-scrollbar -me-5 mt-8 flex snap-x snap-proximity gap-5 overflow-x-auto overscroll-x-contain pb-2 pe-5 sm:-me-7 sm:pe-7 lg:-me-10 lg:pe-10"
         >
           {projects.map((project, i) => (
             <div
               key={project.id}
               className="w-[80vw] shrink-0 snap-start sm:w-[46vw] lg:w-[30vw] xl:w-[380px]"
             >
-              <ProjectCard project={project} index={i} />
+              <ProjectCard project={project} index={i} instant />
             </div>
           ))}
         </div>
@@ -117,8 +121,9 @@ export function ProjectRail({ title, subtitle, projects, viewAllTo, index = '01'
       <div className="container-x mt-7 flex items-center gap-6">
         <div className="h-[2px] flex-1 overflow-hidden rounded-full bg-ink-200">
           <div
-            className="h-full rounded-full bg-gradient-to-r from-brand-500 to-brand-300 transition-[width] duration-200 ease-out"
-            style={{ width: `${Math.max(progress * 100, 8)}%` }}
+            ref={barRef}
+            className="h-full w-full origin-left rounded-full bg-gradient-to-r from-brand-500 to-brand-300 will-change-transform"
+            style={{ transform: 'scaleX(0.08)' }}
           />
         </div>
 

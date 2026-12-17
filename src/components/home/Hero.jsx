@@ -1,5 +1,5 @@
-import { useRef } from 'react';
-import { motion, useScroll, useSpring, useTransform } from 'framer-motion';
+import { useEffect, useRef } from 'react';
+import { motion, useInView, useScroll, useTransform } from 'framer-motion';
 import { useMotionPreference } from '@/hooks/useMotionPreference';
 import { site } from '@/lib/site';
 import { WordReveal } from '@/components/common/Reveal';
@@ -13,13 +13,25 @@ import { Counter } from '@/components/common/Counter';
 function HeroVideo() {
   const reduce = useMotionPreference();
   const { video, poster } = site.hero ?? {};
+  const videoRef = useRef(null);
+  const wrapRef = useRef(null);
+  const onScreen = useInView(wrapRef, { amount: 0.05 });
+
+  // Don't decode video frames while the hero is scrolled out of view.
+  useEffect(() => {
+    const el = videoRef.current;
+    if (!el) return;
+    if (onScreen) el.play().catch(() => {});
+    else el.pause();
+  }, [onScreen]);
 
   return (
-    <div className="absolute inset-0 overflow-hidden bg-ink-950">
+    <div ref={wrapRef} className="absolute inset-0 overflow-hidden bg-ink-950">
       {reduce || !video ? (
         <img src={poster} alt="" className="h-full w-full object-cover" fetchpriority="high" />
       ) : (
         <video
+          ref={videoRef}
           className="h-full w-full object-cover"
           src={video}
           poster={poster}
@@ -46,7 +58,7 @@ function LightDust() {
   const reduce = useMotionPreference();
   if (reduce) return null;
 
-  const motes = Array.from({ length: 24 }, (_, i) => ({
+  const motes = Array.from({ length: 8 }, (_, i) => ({
     id: i,
     left: (i * 37) % 100,
     top: (i * 53) % 100,
@@ -61,7 +73,7 @@ function LightDust() {
         <motion.span
           key={m.id}
           className="absolute rounded-full bg-sky-200/70"
-          style={{ left: `${m.left}%`, top: `${m.top}%`, width: m.size, height: m.size, filter: 'blur(0.5px)' }}
+          style={{ left: `${m.left}%`, top: `${m.top}%`, width: m.size, height: m.size }}
           animate={{ y: [0, -50, 0], opacity: [0, 0.9, 0] }}
           transition={{ duration: m.dur, delay: m.delay, repeat: Infinity, ease: 'easeInOut' }}
         />
@@ -77,8 +89,7 @@ export function Hero() {
   // Content drifts up and fades as the hero leaves — the section behind it
   // appears to slide over the plate rather than merely scroll past.
   const { scrollYProgress } = useScroll({ target: ref, offset: ['start start', 'end start'] });
-  const rawY = useTransform(scrollYProgress, [0, 1], [0, 140]);
-  const y = useSpring(rawY, { stiffness: 90, damping: 24, mass: 0.6 });
+  const y = useTransform(scrollYProgress, [0, 1], [0, 140]);
   const opacity = useTransform(scrollYProgress, [0, 0.75], [1, 0]);
 
   const stats = site.stats ?? [];
@@ -93,7 +104,7 @@ export function Hero() {
         style={reduce ? undefined : { y, opacity }}
       >
         {/* Subtle glow behind text for better readability */}
-        <div className="absolute left-0 top-1/2 -translate-y-1/2 h-[400px] w-[600px] rounded-full bg-ink-950/40 blur-[100px] pointer-events-none" />
+        <div className="absolute left-0 top-1/2 -translate-y-1/2 h-[400px] w-[600px] rounded-full pointer-events-none bg-[radial-gradient(closest-side,rgba(18,59,102,0.4),transparent)]" />
         
         <div className="max-w-4xl relative z-10">
           <motion.p
@@ -145,7 +156,7 @@ export function Hero() {
         animate={{ opacity: 1 }}
         transition={{ duration: 0.8, delay: 1.8 }}
       >
-        <span className="relative grid h-9 w-[22px] place-items-start justify-center rounded-full border border-white/40 pt-1.5 backdrop-blur-sm bg-white/5">
+        <span className="relative grid h-9 w-[22px] place-items-start justify-center rounded-full border border-white/40 pt-1.5 bg-white/10">
           <span className="h-1.5 w-1.5 animate-scroll-dot rounded-full bg-sky-300" />
         </span>
         <span className="text-[10px] font-semibold uppercase tracking-[0.24em] text-white/65">Scroll</span>

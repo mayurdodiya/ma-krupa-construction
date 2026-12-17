@@ -93,16 +93,14 @@ export function CategoryShowcase() {
                     <div
                       aria-hidden="true"
                       className="pointer-events-none absolute inset-3 rounded-2xl border border-white/15 transition-colors duration-500 group-hover:border-brand-500/60"
-                      style={{ transform: 'translateZ(14px)' }}
                     />
 
                     {/* Content plane, lifted furthest forward. */}
                     <div
                       className="absolute inset-0 flex flex-col justify-between p-6"
-                      style={{ transform: 'translateZ(26px)' }}
                     >
                       <div className="flex items-start justify-between">
-                        <span className="grid h-11 w-11 place-items-center rounded-full border border-white/20 bg-ink-950/50 text-brand-300 backdrop-blur-sm transition-all duration-500 group-hover:border-brand-500 group-hover:bg-brand-500 group-hover:text-ink-950">
+                        <span className="grid h-11 w-11 place-items-center rounded-full border border-white/20 bg-ink-950/70 text-brand-300 transition-all duration-500 group-hover:border-brand-500 group-hover:bg-brand-500 group-hover:text-ink-950">
                           <Icon className="h-[18px] w-[18px]" />
                         </span>
                         <span className="sec-index pt-1">0{i + 1}</span>

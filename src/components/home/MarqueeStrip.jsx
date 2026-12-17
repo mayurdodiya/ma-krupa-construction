@@ -25,7 +25,9 @@ export function MarqueeStrip() {
         ))}
       </ul>
 
-      <div className="edge-fade">
+      <div className="relative">
+        <div aria-hidden="true" className="pointer-events-none absolute inset-y-0 start-0 z-10 w-16 bg-gradient-to-r from-ink-100 to-transparent" />
+        <div aria-hidden="true" className="pointer-events-none absolute inset-y-0 end-0 z-10 w-16 bg-gradient-to-l from-ink-100 to-transparent" />
         <div
           aria-hidden="true"
           className={`flex w-max items-center gap-10 whitespace-nowrap ${

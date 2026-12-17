@@ -56,7 +56,6 @@ export function VideoShowcase() {
   }, [inView, videoExists]);
 
   const { scrollYProgress } = useScroll({ target: ref, offset: ['start end', 'end start'] });
-  const rotateX = useTransform(scrollYProgress, [0, 0.5, 1], [8, 0, -6]);
   const scale = useTransform(scrollYProgress, [0, 0.5, 1], [0.94, 1, 0.97]);
 
   return (
@@ -83,7 +82,7 @@ export function VideoShowcase() {
         <div className="perspective-far mt-14 sm:mt-16">
           <motion.div
             className="preserve-3d relative mx-auto max-w-6xl"
-            style={reduce ? undefined : { rotateX, scale, transformOrigin: 'center bottom' }}
+            style={reduce ? undefined : { scale, transformOrigin: 'center bottom' }}
           >
             <div className="group relative aspect-video w-full overflow-hidden rounded-2xl border border-ink-200 bg-ink-950 shadow-glow">
               {videoExists ? (

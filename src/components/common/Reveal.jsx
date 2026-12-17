@@ -84,11 +84,10 @@ export function TiltIn({ children, className = '', delay = 0 }) {
   return (
     <motion.div
       className={className}
-      initial={{ opacity: 0, y: 44, rotateX: 9 }}
-      whileInView={{ opacity: 1, y: 0, rotateX: 0 }}
+      initial={{ opacity: 0, y: 44 }}
+      whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.2 }}
       transition={{ duration: 0.95, delay, ease: EASE }}
-      style={{ transformPerspective: 1200 }}
     >
       {children}
     </motion.div>
@@ -104,7 +103,7 @@ export function Parallax({ children, speed = 60, className = '' }) {
   const reduce = useMotionPreference();
   const { scrollYProgress } = useScroll({ target: ref, offset: ['start end', 'end start'] });
   const raw = useTransform(scrollYProgress, [0, 1], [speed, -speed]);
-  const y = useSpring(raw, SOFT_SPRING);
+  const y = raw;
 
   if (reduce) return <div className={className}>{children}</div>;
 
@@ -124,7 +123,7 @@ export function ParallaxImage({ src, alt = '', speed = 90, zoom = 1.18, classNam
   const reduce = useMotionPreference();
   const { scrollYProgress } = useScroll({ target: ref, offset: ['start end', 'end start'] });
   const rawY = useTransform(scrollYProgress, [0, 1], [`-${speed / 2}px`, `${speed / 2}px`]);
-  const y = useSpring(rawY, SOFT_SPRING);
+  const y = rawY;
 
   return (
     <div ref={ref} className={`absolute inset-0 overflow-hidden ${className}`}>
@@ -134,7 +133,7 @@ export function ParallaxImage({ src, alt = '', speed = 90, zoom = 1.18, classNam
         loading="lazy"
         decoding="async"
         className="h-full w-full object-cover"
-        style={reduce ? undefined : { y, scale: zoom }}
+        style={reduce ? undefined : { y, scale: zoom, willChange: 'transform' }}
       />
     </div>
   );
@@ -297,7 +296,7 @@ export function DriftX({ children, from = -60, to = 60, className = '' }) {
   const reduce = useReducedMotion();
   const { scrollYProgress } = useScroll({ target: ref, offset: ['start end', 'end start'] });
   const raw = useTransform(scrollYProgress, [0, 1], [from, to]);
-  const x = useSpring(raw, SOFT_SPRING);
+  const x = raw;
 
   if (reduce) return <div className={className}>{children}</div>;
 

@@ -21,7 +21,7 @@ export function StatusBadge({ status, className = '', showDot = true }) {
 
   return (
     <span
-      className={`inline-flex items-center gap-1.5 rounded-md px-2.5 py-1 text-[10px] font-bold uppercase tracking-[0.12em] ring-1 ring-inset backdrop-blur-sm ${
+      className={`inline-flex items-center gap-1.5 rounded-md px-2.5 py-1 text-[10px] font-bold uppercase tracking-[0.12em] ring-1 ring-inset ${
         TONE[status] ?? TONE.ongoing
       } ${className}`}
     >

@@ -12,14 +12,14 @@ import { getCategory } from '@/lib/site';
  * The whole card is one link, so the hit target is the full surface rather
  * than a small "View details" button.
  */
-export function ProjectCard({ project, index = 0 }) {
+export function ProjectCard({ project, index = 0, instant = false }) {
   const reduce = useMotionPreference();
   const category = getCategory(project.category);
   const isLive = project.status === 'ongoing' && project.progress > 0;
 
   return (
     <motion.article
-      initial={reduce ? false : { opacity: 0, y: 40 }}
+      initial={reduce || instant ? false : { opacity: 0, y: 40 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.15 }}
       transition={{ duration: 0.8, delay: Math.min(index * 0.07, 0.35), ease: [0.22, 1, 0.36, 1] }}
@@ -27,13 +27,13 @@ export function ProjectCard({ project, index = 0 }) {
     >
       <Link
         to={`/projects/${project.id}`}
-        className="flex h-full flex-col overflow-hidden rounded-[1.15rem] border border-ink-200 bg-white shadow-soft transition-all duration-[600ms] ease-[var(--ease-lux)] hover:-translate-y-1.5 hover:border-brand-500/45 hover:shadow-glow"
+        className="flex h-full flex-col overflow-hidden rounded-[1.15rem] border border-ink-200 bg-white shadow-soft transition-[transform,border-color,box-shadow] duration-[600ms] ease-[var(--ease-lux)] hover:-translate-y-1.5 hover:border-brand-500/45 hover:shadow-glow"
       >
         <div className="relative aspect-[4/3] overflow-hidden">
           <img
             src={project.cover}
             alt={project.name}
-            loading="lazy"
+            loading={instant ? 'eager' : 'lazy'}
             decoding="async"
             className="img-lux h-full w-full object-cover"
           />
@@ -41,7 +41,7 @@ export function ProjectCard({ project, index = 0 }) {
 
           <span className="absolute start-3.5 top-3.5 flex flex-wrap gap-1.5">
             <StatusBadge status={project.status} />
-            <span className="inline-flex items-center rounded-md border border-white/20 bg-ink-950/60 px-2.5 py-1 text-[10px] font-bold uppercase tracking-[0.12em] text-white/85 backdrop-blur-sm">
+            <span className="inline-flex items-center rounded-md border border-white/20 bg-ink-950/75 px-2.5 py-1 text-[10px] font-bold uppercase tracking-[0.12em] text-white/85">
               {category?.shortName}
             </span>
           </span>
@@ -54,13 +54,9 @@ export function ProjectCard({ project, index = 0 }) {
                 <span className="text-brand-300">{project.progress}%</span>
               </span>
               <span className="mt-1.5 block h-[3px] w-full overflow-hidden rounded-full bg-white/20">
-                <motion.span
-                  className="block h-full rounded-full bg-brand-500"
-                  initial={reduce ? false : { width: 0 }}
-                  whileInView={{ width: `${project.progress}%` }}
-                  viewport={{ once: true, amount: 0.6 }}
-                  transition={{ duration: 1.2, delay: 0.25, ease: [0.22, 1, 0.36, 1] }}
-                  style={reduce ? { width: `${project.progress}%` } : undefined}
+<span
+                  className="block h-full origin-left rounded-full bg-brand-500"
+                  style={{ transform: `scaleX(${project.progress / 100})` }}
                 />
               </span>
             </span>

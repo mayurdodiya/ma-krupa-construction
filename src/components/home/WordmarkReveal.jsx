@@ -1,5 +1,5 @@
 import { useRef } from 'react';
-import { motion, useScroll, useSpring, useTransform } from 'framer-motion';
+import { motion } from 'framer-motion';
 import { site } from '@/lib/site';
 import { useMotionPreference } from '@/hooks/useMotionPreference';
 
@@ -18,15 +18,6 @@ import { useMotionPreference } from '@/hooks/useMotionPreference';
 export function WordmarkReveal() {
   const ref = useRef(null);
   const reduce = useMotionPreference();
-
-  const { scrollYProgress } = useScroll({ target: ref, offset: ['start end', 'end start'] });
-  const rawSize = useTransform(scrollYProgress, [0, 1], [140, 108]);
-  const size = useSpring(rawSize, { stiffness: 80, damping: 26, mass: 0.7 });
-  const bgSize = useTransform(size, (v) => `${v}% auto`);
-
-  const rawPos = useTransform(scrollYProgress, [0, 1], [20, 78]);
-  const pos = useSpring(rawPos, { stiffness: 80, damping: 26, mass: 0.7 });
-  const bgPos = useTransform(pos, (v) => `50% ${v}%`);
 
   const image = site.hero?.wordmark ?? site.hero?.slides?.[0];
   const words = site.shortName.split(' ');
@@ -87,8 +78,8 @@ export function WordmarkReveal() {
                 className="block bg-cover bg-center bg-clip-text font-display text-[19vw] font-semibold leading-[1.08] tracking-[-0.02em] text-transparent sm:text-[17vw] lg:text-[15vw]"
                 style={{
                   backgroundImage: `url(${image})`,
-                  backgroundSize: reduce ? '120% auto' : bgSize,
-                  backgroundPosition: reduce ? '50% 50%' : bgPos,
+                  backgroundSize: '120% auto',
+                  backgroundPosition: '50% 50%',
                   WebkitBackgroundClip: 'text',
                   WebkitTextFillColor: 'transparent',
                 }}

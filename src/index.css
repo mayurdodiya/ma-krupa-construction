@@ -62,7 +62,7 @@
   .btn-light:hover::after { @apply opacity-100; animation: shimmer 0.9s ease-out; }
 
   /* ---- Surfaces ------------------------------------------------------ */
-  .card { @apply rounded-2xl border border-ink-200 bg-white/80 shadow-soft backdrop-blur-sm; }
+  .card { @apply rounded-2xl border border-ink-200 bg-white shadow-soft; }
   .card-lux {
     @apply relative overflow-hidden rounded-[1.25rem] border border-ink-200 bg-white/90
            shadow-soft transition-all duration-500 hover:border-brand-500/50 hover:shadow-glow;
@@ -138,6 +138,7 @@
   .backface-hidden { backface-visibility: hidden; }
 
   /* Image treatment: slight desaturation until hovered, so colour reads as focus. */
-  .img-lux { @apply transition-[transform,filter] duration-[900ms] ease-[var(--ease-lux)]; filter: saturate(0.85) contrast(1.05); }
-  .group:hover .img-lux { @apply scale-[1.06]; filter: saturate(1.05) contrast(1.02); }
+  .img-lux { @apply transition-transform duration-[900ms] ease-[var(--ease-lux)]; }
+  .group:hover .img-lux { @apply scale-[1.06]; }
+  .animate-marquee, .animate-marquee-rev { will-change: transform; }
 }

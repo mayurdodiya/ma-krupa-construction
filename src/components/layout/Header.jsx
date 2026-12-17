@@ -1,13 +1,12 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, NavLink, useLocation, useNavigate } from 'react-router-dom';
-import { AnimatePresence, motion } from 'framer-motion';
+import { AnimatePresence, motion, useScroll } from 'framer-motion';
 import { useMotionPreference } from '@/hooks/useMotionPreference';
 import {
   Menu, X, Phone, ChevronDown, CalendarCheck, Mail, Search, ArrowRight,
   Globe2, Building2, Sparkles, ExternalLink,
 } from 'lucide-react';
 import { useLockBodyScroll } from '@/hooks/useLockBodyScroll';
-import { useScrollProgress } from '@/hooks/useScrollProgress';
 import { site, telLink, mailLink, categories, statuses, projects, products } from '@/lib/site';
 import { Magnetic } from '@/components/common/Reveal';
 
@@ -109,7 +108,7 @@ function SearchOverlay({ open, onClose }) {
     <AnimatePresence>
       {open && (
         <motion.div
-          className="fixed inset-0 z-[110] bg-ink-50/97 backdrop-blur-xl"
+          className="fixed inset-0 z-[110] bg-ink-50"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
@@ -449,7 +448,8 @@ export function Header() {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
-  const progress = useScrollProgress();
+  // Motion value: drives the progress bar on the GPU with zero React re-renders.
+  const { scrollYProgress } = useScroll();
   useLockBodyScroll(mobileOpen);
 
   // Transparent over the landing hero, ivory everywhere else — the bar only
@@ -473,8 +473,8 @@ export function Header() {
     <>
       <header className="fixed inset-x-0 top-0 z-[100]">
         <motion.div
-          className={`transition-all duration-500 ${
-            solid ? 'bg-ink-50/95 shadow-soft backdrop-blur-xl' : 'bg-gradient-to-b from-ink-950/80 to-transparent'
+          className={`transition-[background-color,box-shadow] duration-500 ${
+            solid ? 'bg-ink-50 shadow-soft' : 'bg-gradient-to-b from-ink-950/80 to-transparent'
           }`}
           animate={reduce ? undefined : { paddingTop: scrolled ? 0 : 4, paddingBottom: scrolled ? 0 : 4 }}
         >
@@ -575,8 +575,8 @@ export function Header() {
           {/* Reading progress — reads as a construction fill line. */}
           <div className="h-[2px] w-full bg-transparent">
             <div
-              className="h-full origin-left bg-gradient-to-r from-brand-500 to-brand-300"
-              style={{ width: `${progress * 100}%` }}
+              className="h-full w-full origin-left bg-gradient-to-r from-brand-500 to-brand-300 will-change-transform"
+              style={{ scaleX: scrollYProgress }}
             />
           </div>
         </motion.div>
