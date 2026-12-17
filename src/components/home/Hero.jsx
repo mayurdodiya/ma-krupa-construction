@@ -1,116 +1,42 @@
-import { useCallback, useEffect, useRef, useState } from 'react';
-import { AnimatePresence, motion, useScroll, useSpring, useTransform } from 'framer-motion';
+import { useRef } from 'react';
+import { motion, useScroll, useSpring, useTransform } from 'framer-motion';
 import { useMotionPreference } from '@/hooks/useMotionPreference';
-import { ChevronLeft, ChevronRight } from 'lucide-react';
 import { site } from '@/lib/site';
 import { WordReveal } from '@/components/common/Reveal';
 import { Counter } from '@/components/common/Counter';
 
-const SLIDE_MS = 5500;
-
 /**
- * Landing splash: an auto-advancing carousel of real project photography —
- * this is the first thing a visitor sees, not a video. (The showreel gets
- * its own dedicated section right below the Hero instead of living behind a
- * "watch" button here — see `VideoShowcase`.)
- *
- * Each slide gets a slow Ken Burns push so the plate is never static, even
- * while parked on one image. Manual arrows/dots pause the auto-advance
- * timer; it resumes automatically after `SLIDE_MS` of no interaction so a
- * visitor who never touches the controls still sees the full set.
+ * Landing splash: a full-bleed, looping, muted showreel video behind the
+ * headline (autoplays inline, no click needed). The poster image shows while
+ * the file loads, and is all that is shown to visitors who prefer reduced motion.
  */
-function HeroCarousel({ index, onIndexChange, paused, onPausedChange }) {
+function HeroVideo() {
   const reduce = useMotionPreference();
-  const slides = site.hero?.slides ?? [];
-  const count = slides.length;
-
-  useEffect(() => {
-    if (reduce || paused || count < 2) return undefined;
-    const t = setInterval(() => onIndexChange((i) => (i + 1) % count), SLIDE_MS);
-    return () => clearInterval(t);
-  }, [reduce, paused, count, onIndexChange]);
-
-  const goTo = useCallback(
-    (next) => {
-      onIndexChange(next);
-      onPausedChange(true);
-      const resume = setTimeout(() => onPausedChange(false), SLIDE_MS * 1.4);
-      return () => clearTimeout(resume);
-    },
-    [onIndexChange, onPausedChange],
-  );
+  const { video, poster } = site.hero ?? {};
 
   return (
     <div className="absolute inset-0 overflow-hidden bg-ink-950">
-      <AnimatePresence initial={false}>
-        {slides[index] && (
-          <motion.div
-            key={slides[index]}
-            className="absolute inset-0"
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-            transition={{ duration: 1.4, ease: 'easeInOut' }}
-          >
-            <img
-              src={slides[index]}
-              alt=""
-              className={`h-full w-full object-cover ${reduce ? 'scale-105' : 'animate-ken-burns'}`}
-              style={reduce ? undefined : { animationDuration: `${SLIDE_MS + 3500}ms` }}
-              fetchpriority={index === 0 ? 'high' : undefined}
-            />
-          </motion.div>
-        )}
-      </AnimatePresence>
+      {reduce || !video ? (
+        <img src={poster} alt="" className="h-full w-full object-cover" fetchpriority="high" />
+      ) : (
+        <video
+          className="h-full w-full object-cover"
+          src={video}
+          poster={poster}
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="auto"
+          aria-hidden="true"
+        />
+      )}
 
-      {/* Grade: lighter overlays to show more of the beautiful construction photography */}
+      {/* Grade: light overlays keep the footage vivid while text stays readable */}
       <div className="absolute inset-0 bg-ink-950/15" />
       <div className="absolute inset-0 bg-gradient-to-r from-ink-950/60 via-ink-950/20 to-transparent" />
-      {/* Subtle bottom fade for blending with next section */}
       <div className="absolute inset-0 bg-gradient-to-t from-ink-950/70 via-transparent to-ink-950/20" />
-      {/* Soft vignette for depth */}
       <div className="absolute inset-0 bg-vignette opacity-50" />
-
-      {/* Carousel controls */}
-      {count > 1 && (
-        <>
-          <div className="absolute inset-x-0 bottom-28 z-10 flex items-center justify-center gap-2.5 sm:bottom-32">
-            {slides.map((s, i) => (
-              <button
-                key={s}
-                type="button"
-                onClick={() => goTo(i)}
-                aria-label={`Go to slide ${i + 1}`}
-                aria-current={i === index}
-                className="group relative grid h-6 w-6 place-items-center"
-              >
-                <span
-                  className={`h-1.5 rounded-full transition-all duration-500 ${
-                    i === index ? 'w-6 bg-sky-300 shadow-[0_0_10px_rgba(40,120,185,0.5)]' : 'w-1.5 bg-white/50 group-hover:bg-white/80'
-                  }`}
-                />
-              </button>
-            ))}
-          </div>
-
-          <button
-            type="button"
-            onClick={() => goTo((index - 1 + count) % count)}
-            aria-label="Previous slide"
-            className="absolute start-3 top-1/2 z-10 hidden h-11 w-11 -translate-y-1/2 place-items-center rounded-full border border-white/30 bg-white/8 text-white backdrop-blur-md transition-all hover:border-sky-300 hover:bg-white/15 hover:shadow-[0_0_20px_rgba(40,120,185,0.2)] sm:grid"
-          >
-            <ChevronLeft className="h-5 w-5" />
-          </button>
-          <button
-            type="button"
-            onClick={() => goTo((index + 1) % count)}
-            aria-label="Next slide"
-            className="absolute end-3 top-1/2 z-10 hidden h-11 w-11 -translate-y-1/2 place-items-center rounded-full border border-white/30 bg-white/8 text-white backdrop-blur-md transition-all hover:border-sky-300 hover:bg-white/15 hover:shadow-[0_0_20px_rgba(40,120,185,0.2)] sm:grid"
-          >
-            <ChevronRight className="h-5 w-5" />
-          </button>
-        </>
-      )}
     </div>
   );
 }
@@ -147,8 +73,6 @@ function LightDust() {
 export function Hero() {
   const reduce = useMotionPreference();
   const ref = useRef(null);
-  const [index, setIndex] = useState(0);
-  const [paused, setPaused] = useState(false);
 
   // Content drifts up and fades as the hero leaves — the section behind it
   // appears to slide over the plate rather than merely scroll past.
@@ -161,7 +85,7 @@ export function Hero() {
 
   return (
     <section ref={ref} className="relative min-h-[100svh] w-full overflow-hidden">
-      <HeroCarousel index={index} onIndexChange={setIndex} paused={paused} onPausedChange={setPaused} />
+      <HeroVideo />
       <LightDust />
 
       <motion.div

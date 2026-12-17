@@ -33,7 +33,7 @@
     {
       "id": "completed-projects",
       "keywords": ["completed", "delivered", "past project", "finished", "handover", "track record"],
-      "response": "We have delivered 48 projects in 21 years. Four are featured on the site: Maa Krupa Trade Centre, Maa Krupa Heights, Maa Krupa Textile Sheds and Maa Krupa Green Acres. All were handed over on or ahead of the committed date.",
+      "response": "We have delivered 48 projects in 14 years. Four are featured on the site: Maa Krupa Trade Centre, Maa Krupa Heights, Maa Krupa Textile Sheds and Maa Krupa Green Acres. All were handed over on or ahead of the committed date.",
       "chips": ["Open past projects", "Read testimonials"],
       "action": { "label": "View past projects", "to": "/projects?status=completed" }
     },
@@ -127,21 +127,21 @@
     {
       "id": "contact",
       "keywords": ["contact", "phone", "number", "email", "address", "office", "location", "where are you", "reach"],
-      "response": "Call us on +91 83473 37661, email sales@makrupaconstruction.com, or visit Maa Krupa House, 4th Floor, Ring Road, Udhna Darwaja, Surat 395002. We are open Monday to Saturday, 9:30 AM to 7:00 PM.",
+      "response": "Call us on +91 81419 99699, email info@maakrupadevelopers.com, or visit 608, The Lenora Business Hub, New City Light Rd, New City Light, Althan, Surat 395007. We are open Monday to Saturday, 9:30 AM to 7:00 PM.",
       "chips": ["Open contact page", "Book a meeting"],
       "action": { "label": "Open contact page", "to": "/contact" }
     },
     {
       "id": "company",
       "keywords": ["about", "who are you", "company", "experience", "years", "founder", "history", "trust"],
-      "response": "Maa Krupa Group was founded in Surat in 2004. In 21 years we have delivered 48 projects covering 32 lakh sq.ft. to more than 3,600 families and businesses, across commercial, industrial, residential and farmhouse verticals, with design and execution kept in house.",
+      "response": "Maa Krupa Group was founded in Surat in 2012. In 14 years we have delivered 48 projects covering 32 lakh sq.ft. to more than 3,600 families and businesses, across commercial, industrial, residential and farmhouse verticals, with design and execution kept in house.",
       "chips": ["Read our story", "See past projects"],
       "action": { "label": "About us", "to": "/about" }
     },
     {
       "id": "human",
       "keywords": ["human", "agent", "talk to someone", "real person", "sales person", "call me", "executive"],
-      "response": "Of course. Call +91 83473 37661 during office hours and you will reach our sales desk directly, or message us on WhatsApp any time. You can also book a phone callback at a slot that suits you and we will call you.",
+      "response": "Of course. Call +91 81419 99699 during office hours and you will reach our sales desk directly, or message us on WhatsApp any time. You can also book a phone callback at a slot that suits you and we will call you.",
       "chips": ["Book a callback", "Open contact page"],
       "action": { "label": "Book a callback", "to": "/book-meeting" }
     }
